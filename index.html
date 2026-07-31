@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rassik — White-label streaming infrastructure</title>
+<meta name="description" content="Rassik is the full stack behind a modern music streaming platform — storefront, admin console, mobile apps, search, and the pipes underneath — deployed under your brand." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="wordmark" href="#top">RASSIK</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#platform">Platform</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#security">Security</a>
+      <a href="#deploy">Deployment</a>
+      <a href="#contact" class="nav-cta-mobile">Book a demo</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost btn-sm">Talk to sales</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Book a demo</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-waveform" id="heroWaveform" aria-hidden="true"></div>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">White-label streaming infrastructure</p>
+      <h1>Launch a streaming<br>platform. Not a<br><span class="hl">ten-person infra team.</span></h1>
+      <p class="hero-sub">Rassik is the full stack behind a modern music service — storefront, admin console, native mobile apps, and the plumbing underneath — deployed under your brand in weeks, not fiscal years.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#contact">Book a demo</a>
+        <a class="btn btn-ghost btn-lg" href="#architecture">See the architecture <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div class="signal-readout">
+      <div class="readout-item">
+        <span class="readout-value" data-count-to="99.98" data-decimals="2">0</span><span class="readout-unit">%</span>
+        <span class="readout-label">Uptime, trailing 90 days*</span>
+      </div>
+      <div class="readout-item">
+        <span class="readout-value" data-count-to="80" data-prefix="&lt;">0</span><span class="readout-unit">ms</span>
+        <span class="readout-label">P99 API latency*</span>
+      </div>
+      <div class="readout-item">
+        <span class="readout-value" data-count-to="6">0</span>
+        <span class="readout-label">Client surfaces from one catalog</span>
+      </div>
+      <div class="readout-item">
+        <span class="readout-value" data-count-to="1">0</span><span class="readout-unit">&nbsp;day</span>
+        <span class="readout-label">To wire in your own SSO*</span>
+      </div>
+    </div>
+    <p class="readout-footnote">*Representative figures from reference deployments — every environment gets its own numbers on the demo call.</p>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="trust-strip">
+    <p>Built on infrastructure already carrying production catalogs</p>
+    <div class="trust-logos" aria-label="Technology stack">
+      <span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Meilisearch</span>
+      <span>Authentik&nbsp;/&nbsp;OIDC</span><span>Cloudflare&nbsp;R2</span><span>Prometheus</span><span>Jaeger</span>
+    </div>
+  </section>
+
+  <!-- ============ FEATURE SPOTLIGHT: CONSOLE ============ -->
+  <section class="spotlight" id="platform">
+    <div class="spotlight-copy">
+      <p class="tag">[console]</p>
+      <h2>One console. Every storefront.</h2>
+      <p class="spotlight-lede">Your catalog team gets a single operations surface for tracks, artists, albums, and playlists — with the permissions, audit trail, and bulk tools an actual label runs on, not a demo CRUD screen.</p>
+      <ul class="checklist">
+        <li>Structured metadata for tracks, artists, albums, and playlists — versioned and API-first</li>
+        <li>Bulk ingestion and moderation queues for catalog teams managing thousands of releases</li>
+        <li>Role-scoped access, so A&R, ops, and support see only what their job requires</li>
+        <li>Every change traceable — who edited what, and when</li>
+      </ul>
+    </div>
+    <div class="spotlight-visual" aria-hidden="true">
+      <div class="mock-console">
+        <div class="mock-console-bar">
+          <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+          <span class="mock-console-title">admin.yourbrand.com</span>
+        </div>
+        <div class="mock-console-body">
+          <div class="mock-sidebar">
+            <div class="mock-side-item mock-side-active">Catalog</div>
+            <div class="mock-side-item">Artists</div>
+            <div class="mock-side-item">Playlists</div>
+            <div class="mock-side-item">Uploads</div>
+            <div class="mock-side-item">Analytics</div>
+            <div class="mock-side-item">Users</div>
+          </div>
+          <div class="mock-table">
+            <div class="mock-row mock-row-head"><span>Track</span><span>Artist</span><span>Status</span></div>
+            <div class="mock-row"><span>Moke Prane Mari Gel</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
+            <div class="mock-row"><span>Signal &amp; Noise</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
+            <div class="mock-row"><span>Late Shift</span><span>—</span><span class="mock-pill mock-pill-review">In review</span></div>
+            <div class="mock-row"><span>Low Orbit</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="waveform-divider" data-annotation="CATALOG → SEARCH INDEX → STOREFRONT, PROPAGATES IN SECONDS"></div>
+
+  <!-- ============ FEATURE GRID ============ -->
+  <section class="feature-grid">
+    <h2>Everything a modern catalog needs. Already wired together.</h2>
+    <p class="section-sub">Six systems that normally take six vendor contracts to assemble — shipped as one platform.</p>
+    <div class="grid">
+      <article class="card">
+        <p class="card-tag">[catalog]</p>
+        <h3>Structured catalog, not a spreadsheet</h3>
+        <p>Tracks, artists, albums, and playlists as first-class, typed entities — with a shared API client so web, admin, and mobile never drift out of sync.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[search]</p>
+        <h3>Search that keeps up with typing</h3>
+        <p>Meilisearch-backed instant search — typo-tolerant, sub-50ms, reindexed as your catalog changes. No stale results, no separate search vendor.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[auth]</p>
+        <h3>Bring your own identity</h3>
+        <p>Authentik-based SSO over OIDC. Point it at your existing IdP, enforce it across web, admin, and mobile, and rotate tokens without touching client code.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[storage]</p>
+        <h3>Global media delivery, no egress surprises</h3>
+        <p>Audio and artwork served from Cloudflare R2 — presigned, cache-friendly, and priced without the egress bill that comes with the usual object stores.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[mobile]</p>
+        <h3>Native apps from day one</h3>
+        <p>iOS, Android, and web from a single Expo codebase — same catalog, same auth, same release cadence as the rest of the platform.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[observe]</p>
+        <h3>See problems before your customers report them</h3>
+        <p>Prometheus metrics and Jaeger traces wired into every service, so a slow endpoint shows up on a dashboard, not in a support ticket.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ARCHITECTURE ============ -->
+  <section class="architecture" id="architecture">
+    <h2>The stack, laid bare.</h2>
+    <p class="section-sub">No black boxes. Every client talks to one API; every dependency is a named, swappable service.</p>
+    <div class="diagram" role="img" aria-label="Architecture diagram: Web, Admin, and Native clients connect to the Rassik API, which connects to PostgreSQL, Meilisearch, and Cloudflare R2, and exports metrics to Prometheus and Jaeger.">
+      <div class="diagram-row diagram-clients">
+        <div class="diagram-node">Web<span>Next.js</span></div>
+        <div class="diagram-node">Admin<span>Next.js</span></div>
+        <div class="diagram-node">Native<span>Expo · iOS/Android</span></div>
+      </div>
+      <div class="diagram-connector" aria-hidden="true"></div>
+      <div class="diagram-row">
+        <div class="diagram-node diagram-node-core">Rassik API<span>Express · REST · Auth middleware</span></div>
+      </div>
+      <div class="diagram-connector diagram-connector-wide" aria-hidden="true"></div>
+      <div class="diagram-row diagram-infra">
+        <div class="diagram-node diagram-node-infra">PostgreSQL<span>via Prisma</span></div>
+        <div class="diagram-node diagram-node-infra">Meilisearch<span>catalog search</span></div>
+        <div class="diagram-node diagram-node-infra">Cloudflare R2<span>media storage</span></div>
+        <div class="diagram-node diagram-node-infra">Prometheus + Jaeger<span>metrics &amp; traces</span></div>
+      </div>
+    </div>
+    <p class="diagram-footnote">Sits behind Traefik with enforced HTTPS, security headers, and per-route rate limits — deployable via Docker Compose on infrastructure you already run, or ours.</p>
+  </section>
+
+  <!-- ============ SECURITY ============ -->
+  <section class="security" id="security">
+    <div class="security-inner">
+      <p class="tag">[security]</p>
+      <h2>Security your compliance team won't flag.</h2>
+      <p class="section-sub security-sub">Nothing exotic — the controls a technical buyer actually checks for, applied consistently across every surface.</p>
+      <div class="security-grid">
+        <div class="security-item">
+          <p class="mono-tag">SSO / OIDC</p>
+          <p>Authentik-backed single sign-on. Connect your existing identity provider once, enforce it everywhere.</p>
+        </div>
+        <div class="security-item">
+          <p class="mono-tag">SCOPED TOKENS</p>
+          <p>Short-lived, audience-scoped JWTs with rotation — no long-lived credentials sitting in a client.</p>
+        </div>
+        <div class="security-item">
+          <p class="mono-tag">RATE LIMITS</p>
+          <p>Per-route limits at the edge, with a circuit breaker that trips before a slow dependency takes down the API.</p>
+        </div>
+        <div class="security-item">
+          <p class="mono-tag">AUDIT TRAIL</p>
+          <p>Catalog and user changes are attributable — who did what, and when, on every mutation.</p>
+        </div>
+        <div class="security-item">
+          <p class="mono-tag">TLS EVERYWHERE</p>
+          <p>HTTPS enforced end to end, with strict transport security and a locked-down content security policy by default.</p>
+        </div>
+        <div class="security-item">
+          <p class="mono-tag">DATA RESIDENCY</p>
+          <p>Self-host on your infrastructure, or run in a dedicated instance we operate — your data doesn't share a database with anyone else's.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPLOYMENT ============ -->
+  <section class="deploy" id="deploy">
+    <h2>Run it your way.</h2>
+    <p class="section-sub">Same platform, two operating models. Switch later without a rebuild.</p>
+    <div class="deploy-cards">
+      <article class="deploy-card">
+        <p class="tag">[self-hosted]</p>
+        <h3>Your infrastructure</h3>
+        <p>Docker Compose behind Traefik, on your cloud or your racks. Your data never leaves infrastructure you control — full source access, your ops team on call.</p>
+        <ul>
+          <li>Deploy behind your own VPC or data center</li>
+          <li>Bring your own Postgres, object storage, and observability stack</li>
+          <li>You own upgrades, on your schedule</li>
+        </ul>
+      </article>
+      <article class="deploy-card deploy-card-featured">
+        <p class="tag">[managed]</p>
+        <h3>We operate, you brand</h3>
+        <p>A dedicated instance we run — provisioned, patched, and monitored — with your domain, your identity, your storefront on top.</p>
+        <ul>
+          <li>Dedicated database and storage per client, never shared</li>
+          <li>We handle upgrades, backups, and on-call</li>
+          <li>Your team keeps full admin control of the catalog and users</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta" id="contact">
+    <div class="cta-waveform" aria-hidden="true"></div>
+    <div class="cta-content">
+      <h2>Your brand on the marquee.<br>Our plumbing behind the wall.</h2>
+      <p>Tell us what you're trying to launch — we'll show you the console, the API, and a realistic timeline on a 30-minute call.</p>
+      <form class="cta-form" id="ctaForm">
+        <input type="email" name="email" placeholder="you@company.com" aria-label="Work email" required />
+        <button type="submit" class="btn btn-primary btn-lg">Book a demo</button>
+      </form>
+      <p class="cta-footnote" id="ctaFootnote">No sales deck required — bring your catalog questions.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="wordmark">RASSIK</p>
+      <p class="footer-tagline">Streaming infrastructure, white-labeled.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <p class="footer-col-title">Product</p>
+        <a href="#platform">Platform</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#security">Security</a>
+        <a href="#deploy">Deployment</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Company</p>
+        <a href="#contact">Book a demo</a>
+        <a href="#contact">Contact sales</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Rassik. All rights reserved.</p>
+    <p class="mono-tag footer-mono">rassik / streaming-infra / white-label</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
