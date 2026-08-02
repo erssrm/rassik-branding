@@ -45,8 +45,8 @@
       } else {
         bar.style.animation = "none";
       }
-      if (rand() > 0.93) bar.classList.add("is-signal");
-      else if (rand() > 0.75) bar.classList.add("is-trace");
+      if (rand() > 0.93) bar.classList.add("is-peri");
+      else if (rand() > 0.75) bar.classList.add("is-teal");
       wf.appendChild(bar);
       bars.push(bar);
     }
@@ -118,20 +118,85 @@
     requestAnimationFrame(frame);
   }
 
-  /* ---------- CTA form: no backend wired yet, acknowledge locally ---------- */
-  var form = document.getElementById("ctaForm");
-  var footnote = document.getElementById("ctaFootnote");
-  if (form && footnote) {
-    var defaultFootnote = footnote.textContent;
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var email = form.querySelector("input[type=email]").value.trim();
-      if (!email) return;
-      footnote.textContent = "Thanks — we'll reach out at " + email + " shortly.";
-      form.reset();
-      window.setTimeout(function () {
-        footnote.textContent = defaultFootnote;
-      }, 6000);
+  /* ---------- channel strip: switch the live showcase iframe ---------- */
+  var CHANNELS = {
+    web: {
+      src: "showcase/web/index.html",
+      open: "showcase/web/index.html",
+      url: "yourbrand.com",
+      frame: "browser",
+      desc: "The customer-facing storefront your listeners will use — home, artists, genres, search, and playback. Ready to carry your brand, your catalog, your domain."
+    },
+    admin: {
+      src: "showcase/admin/index.html",
+      open: "showcase/admin/index.html",
+      url: "admin.yourbrand.com",
+      frame: "browser",
+      desc: "The console your catalog and operations team will run day to day — content management, moderation, and user administration, without a developer on call."
+    },
+    native: {
+      src: "showcase/native/index.html",
+      open: "showcase/native/index.html",
+      url: "yourbrand://app",
+      frame: "phone",
+      desc: "Your dedicated iOS and Android app, built on the same catalog and account system as the web platform — one codebase, consistent brand across every surface."
+    },
+    analytics: {
+      src: "showcase/analytics/Rassik Analytics Dashboard.html",
+      open: "showcase/analytics/Rassik Analytics Dashboard.html",
+      url: "analytics.yourbrand.com",
+      frame: "browser",
+      desc: "The reporting your business decisions will run on — plays, audience makeup, and top content, ready to plug into your existing BI tools."
+    }
+  };
+
+  var channelButtons = document.querySelectorAll(".channel[data-channel]");
+  var channelFrame = document.getElementById("channelFrame");
+  var channelViewport = document.getElementById("channelViewport");
+  var channelPlateUrl = document.getElementById("channelPlateUrl");
+  var channelOpenFull = document.getElementById("channelOpenFull");
+  var channelDesc = document.getElementById("channelDesc");
+
+  if (channelButtons.length && channelFrame) {
+    channelButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var key = btn.getAttribute("data-channel");
+        var cfg = CHANNELS[key];
+        if (!cfg) return;
+
+        channelButtons.forEach(function (b) {
+          b.setAttribute("aria-selected", b === btn ? "true" : "false");
+        });
+        channelViewport.setAttribute("data-frame", cfg.frame);
+        channelFrame.src = cfg.src;
+        channelPlateUrl.textContent = cfg.url;
+        channelOpenFull.href = cfg.open;
+        channelDesc.innerHTML = cfg.desc;
+      });
     });
+  }
+
+  /* ---------- scroll reveal ---------- */
+  var revealTargets = document.querySelectorAll(
+    ".showcase-head, .architecture-head, .customization h2, .customization .grid, " +
+    ".feature-grid h2, .feature-grid .grid, .security-inner, .deploy h2, .env-grid, " +
+    ".process, .about-inner, .faq-list, .cta-content"
+  );
+  revealTargets.forEach(function (el) { el.classList.add("reveal"); });
+  if (revealTargets.length && "IntersectionObserver" in window) {
+    var revealObs = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    revealTargets.forEach(function (el) { revealObs.observe(el); });
+  } else {
+    revealTargets.forEach(function (el) { el.classList.add("is-visible"); });
   }
 })();

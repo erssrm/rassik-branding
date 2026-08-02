@@ -1,0 +1,276 @@
+/* Rasik Admin — design tokens + mockup chrome.
+   The :root/.dark blocks below are copied verbatim from
+   packages/ui/src/styles/globals.css (aliased by packages/ui/src/themes/
+   rasik-light.css and rasik-dark.css) — the real production theme file
+   apps/admin actually imports (`@rasik/ui/globals.css`), not a reinterpretation.
+   Identical to app-design/web-latest/shared/base.css — same design system,
+   see design.md §2. */
+
+:root {
+  --background: 231 100% 98.6%;
+  --foreground: 212 63% 11.6%;
+  --card: 0 0% 100%;
+  --card-foreground: 212 63% 11.6%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 212 63% 11.6%;
+  --primary: 239 62% 55.3%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 224 15% 39.6%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 219 100% 94.9%;
+  --muted-foreground: 244 10% 30.0%;
+  --accent: 219 100% 94.9%;
+  --accent-foreground: 212 63% 11.6%;
+  --destructive: 0 76% 41.6%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 249 19% 80.6%;
+  --input: 249 19% 80.6%;
+  --ring: 239 62% 55.3%;
+  --radius: 0.5rem;
+
+  --surface: 231 100% 98.6%;
+  --on-surface: 212 63% 11.6%;
+  --on-surface-variant: 244 10% 30.0%;
+  --surface-variant: 216 96% 91.2%;
+  --surface-dim: 217 68% 87.8%;
+  --surface-bright: 231 100% 98.6%;
+  --surface-container-lowest: 0 0% 100%;
+  --surface-container-low: 221 100% 96.9%;
+  --surface-container: 219 100% 94.9%;
+  --surface-container-high: 218 100% 93.1%;
+  --surface-container-highest: 216 96% 91.2%;
+
+  --primary-container: 239 81% 65.5%;
+  --on-primary-container: 244 100% 21.2%;
+  --primary-fixed: 242 100% 93.9%;
+  --primary-fixed-dim: 239 100% 87.6%;
+  --on-primary-fixed: 244 100% 21.2%;
+  --on-primary-fixed-variant: 240 61% 46.3%;
+
+  --secondary-container: 226 90% 92.4%;
+  --on-secondary-container: 224 14% 42.0%;
+  --secondary-fixed: 226 90% 92.4%;
+  --secondary-fixed-dim: 226 35% 81.2%;
+  --on-secondary-fixed: 222 42% 12.7%;
+  --on-secondary-fixed-variant: 226 19% 30.4%;
+
+  --tertiary: 180 83% 30.0%;
+  --tertiary-foreground: 0 0% 100%;
+  --tertiary-container: 180 72% 38.0%;
+  --on-tertiary-container: 0 0% 100%;
+  --tertiary-fixed: 174 72% 88.0%;
+  --tertiary-fixed-dim: 174 72% 72.0%;
+  --on-tertiary-fixed: 180 90% 12.0%;
+  --on-tertiary-fixed-variant: 180 60% 22.0%;
+
+  --error: 0 76% 41.6%;
+  --error-foreground: 0 0% 100%;
+  --error-container: 6 100% 92.0%;
+  --on-error-container: 356 100% 28.8%;
+
+  --success: 122 57% 33.3%;
+  --success-foreground: 0 0% 100%;
+  --success-container: 122 47% 88.0%;
+  --on-success-container: 122 60% 20.0%;
+
+  --warning: 32 98% 47.0%;
+  --warning-foreground: 0 0% 100%;
+  --warning-container: 36 100% 88.0%;
+  --on-warning-container: 32 90% 18.0%;
+
+  --info: 200 98% 41.0%;
+  --info-foreground: 0 0% 100%;
+  --info-container: 199 91% 88.0%;
+  --on-info-container: 200 90% 18.0%;
+
+  --outline: 243 7% 49.2%;
+  --outline-variant: 249 19% 80.6%;
+
+  --inverse-surface: 213 35% 20.0%;
+  --inverse-on-surface: 220 100% 95.9%;
+  --inverse-primary: 239 100% 87.6%;
+
+  --surface-tint: 239 63% 56.3%;
+  --shadow: 0 0% 0.0%;
+  --knob: 0 0% 100%;
+
+  --shadow-1: 0 1px 3px hsl(var(--shadow) / 0.08), 0 1px 2px hsl(var(--shadow) / 0.06);
+  --shadow-2: 0 4px 6px hsl(var(--shadow) / 0.06), 0 2px 4px hsl(var(--shadow) / 0.04);
+  --shadow-3: 0 10px 15px hsl(var(--shadow) / 0.06), 0 4px 6px hsl(var(--shadow) / 0.04);
+  --shadow-4: 0 20px 25px hsl(var(--shadow) / 0.08), 0 8px 10px hsl(var(--shadow) / 0.04);
+  --shadow-5: 0 25px 50px hsl(var(--shadow) / 0.12), 0 10px 20px hsl(var(--shadow) / 0.08);
+}
+
+.dark {
+  --background: 212 63% 11.6%;
+  --foreground: 220 100% 95.9%;
+  --card: 212 63% 11.6%;
+  --card-foreground: 220 100% 95.9%;
+  --popover: 212 63% 11.6%;
+  --popover-foreground: 220 100% 95.9%;
+  --primary: 239 100% 87.6%;
+  --primary-foreground: 244 100% 21.2%;
+  --secondary: 226 19% 30.4%;
+  --secondary-foreground: 220 100% 95.9%;
+  --muted: 213 35% 20.0%;
+  --muted-foreground: 226 35% 81.2%;
+  --accent: 213 35% 20.0%;
+  --accent-foreground: 220 100% 95.9%;
+  --destructive: 6 100% 92.0%;
+  --destructive-foreground: 356 100% 28.8%;
+  --border: 226 19% 30.4%;
+  --input: 226 19% 30.4%;
+  --ring: 239 100% 87.6%;
+
+  --surface: 212 63% 11.6%;
+  --on-surface: 220 100% 95.9%;
+  --on-surface-variant: 249 19% 80.6%;
+  --surface-variant: 213 35% 20.0%;
+  --surface-dim: 213 35% 8.0%;
+  --surface-bright: 213 35% 22.0%;
+  --surface-container-lowest: 212 63% 8.0%;
+  --surface-container-low: 222 42% 10.0%;
+  --surface-container: 218 32% 14.0%;
+  --surface-container-high: 213 35% 18.0%;
+  --surface-container-highest: 214 27% 22.0%;
+
+  --primary-container: 242 100% 93.9%;
+  --on-primary-container: 244 100% 21.2%;
+  --primary-fixed: 242 100% 93.9%;
+  --primary-fixed-dim: 239 100% 87.6%;
+  --on-primary-fixed: 244 100% 21.2%;
+  --on-primary-fixed-variant: 240 61% 46.3%;
+
+  --secondary-container: 226 19% 30.4%;
+  --on-secondary-container: 220 100% 95.9%;
+  --secondary-fixed: 226 19% 30.4%;
+  --secondary-fixed-dim: 226 35% 81.2%;
+  --on-secondary-fixed: 220 100% 95.9%;
+  --on-secondary-fixed-variant: 226 19% 30.4%;
+
+  --tertiary: 174 72% 56.0%;
+  --tertiary-foreground: 180 90% 12.0%;
+  --tertiary-container: 174 60% 30.0%;
+  --on-tertiary-container: 220 100% 95.9%;
+  --tertiary-fixed: 174 72% 56.0%;
+  --tertiary-fixed-dim: 174 72% 72.0%;
+  --on-tertiary-fixed: 180 90% 12.0%;
+  --on-tertiary-fixed-variant: 180 60% 22.0%;
+
+  --error: 6 100% 92.0%;
+  --error-foreground: 356 100% 28.8%;
+  --error-container: 0 76% 41.6%;
+  --on-error-container: 0 0% 100%;
+
+  --success: 122 39% 63.1%;
+  --success-foreground: 122 60% 12.0%;
+  --success-container: 122 30% 25.0%;
+  --on-success-container: 122 50% 90.0%;
+
+  --warning: 36 100% 65.1%;
+  --warning-foreground: 32 90% 12.0%;
+  --warning-container: 32 25% 22.0%;
+  --on-warning-container: 36 90% 85.0%;
+
+  --info: 200 91% 64.1%;
+  --info-foreground: 200 90% 12.0%;
+  --info-container: 200 25% 22.0%;
+  --on-info-container: 199 90% 85.0%;
+
+  --outline: 243 7% 49.2%;
+  --outline-variant: 226 19% 30.4%;
+
+  --inverse-surface: 220 100% 95.9%;
+  --inverse-on-surface: 212 63% 11.6%;
+  --inverse-primary: 239 62% 55.3%;
+
+  --surface-tint: 239 100% 87.6%;
+  --shadow: 0 0% 0.0%;
+  --knob: 0 0% 100%;
+
+  --shadow-1: 0 1px 3px hsl(var(--shadow) / 0.25), 0 1px 2px hsl(var(--shadow) / 0.20);
+  --shadow-2: 0 4px 6px hsl(var(--shadow) / 0.20), 0 2px 4px hsl(var(--shadow) / 0.15);
+  --shadow-3: 0 10px 15px hsl(var(--shadow) / 0.20), 0 4px 6px hsl(var(--shadow) / 0.15);
+  --shadow-4: 0 20px 25px hsl(var(--shadow) / 0.25), 0 8px 10px hsl(var(--shadow) / 0.15);
+  --shadow-5: 0 25px 50px hsl(var(--shadow) / 0.30), 0 10px 20px hsl(var(--shadow) / 0.20);
+}
+
+/* ── theme-transition, copied from packages/ui/src/styles/globals.css ── */
+.theme-transition,
+.theme-transition * {
+  transition: background-color 200ms, border-color 200ms, color 200ms, fill 200ms, stroke 200ms, opacity 200ms, box-shadow 200ms, transform 200ms;
+}
+
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Status LED — the one addition this redesign makes, see design.md §5.
+   Not present in the live app's per-page badge treatments; this is the
+   unified component every list screen in this folder uses. ── */
+.led-dot { width: 6px; height: 6px; border-radius: 9999px; display: inline-block; flex-shrink: 0; }
+.status-led {
+  display: inline-flex; align-items: center; gap: 0.375rem;
+  padding: 0.25rem 0.625rem 0.25rem 0.5rem; border-radius: 9999px;
+  font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+}
+.status-led--live { background: hsl(var(--primary-fixed) / 0.3); color: hsl(var(--on-primary-fixed-variant)); }
+.status-led--live .led-dot { background: hsl(var(--primary)); box-shadow: 0 0 6px hsl(var(--primary) / 0.6); }
+.status-led--pending { background: hsl(var(--tertiary-fixed) / 0.35); color: hsl(var(--on-tertiary-fixed-variant)); }
+.status-led--pending .led-dot { background: hsl(var(--tertiary)); }
+.status-led--attention { background: hsl(var(--destructive) / 0.1); color: hsl(var(--destructive)); }
+.status-led--attention .led-dot { background: hsl(var(--destructive)); }
+
+/* Tabular figures for JetBrains Mono readouts (IDs, counts, dates, durations) — design.md §3 */
+.font-mono { font-variant-numeric: tabular-nums; }
+
+/* ── Mockup-only presentation chrome: a "browser window" frame so the
+   responsive app reads as a desktop product shot. Disabled below 900px
+   so the page becomes the real, fully responsive app for mobile review. ── */
+body { background: hsl(220 30% 90%); }
+.dark body { background: hsl(220 20% 6%); }
+
+.browser-frame {
+  max-width: 1440px;
+  margin: 40px auto;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px -20px rgba(0,0,0,0.35), 0 0 0 1px hsl(var(--border) / 0.6);
+  background: hsl(var(--surface));
+}
+.browser-titlebar {
+  height: 40px;
+  background: hsl(var(--surface-container-low));
+  border-bottom: 1px solid hsl(var(--border) / 0.6);
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 16px;
+}
+.browser-dots { display: flex; gap: 6px; }
+.browser-dots span { width: 11px; height: 11px; border-radius: 9999px; display: block; }
+.browser-url {
+  flex: 1;
+  max-width: 360px;
+  margin: 0 auto;
+  height: 24px;
+  border-radius: 9999px;
+  background: hsl(var(--background));
+  border: 1px solid hsl(var(--border) / 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: hsl(var(--muted-foreground));
+  gap: 6px;
+}
+.browser-viewport {
+  height: 900px;
+  overflow-y: auto;
+  position: relative;
+}
+
+@media (max-width: 900px) {
+  .browser-frame { all: unset; display: block; }
+  .browser-titlebar { display: none; }
+  .browser-viewport { height: auto; overflow: visible; }
+}

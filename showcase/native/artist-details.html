@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Artist Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<a href="home.html" class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<div class="flex items-center gap-1">
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</header>
+
+<main class="pt-16 pb-16 no-scrollbar">
+
+<!-- Ambient hero -->
+<div class="relative h-52 overflow-hidden">
+<img src="https://picsum.photos/seed/arijitsingh/600/400" class="w-full h-full object-cover blur-xl scale-125 opacity-50"/>
+<div class="absolute inset-0 bg-gradient-to-b from-ink/20 via-ink/70 to-ink"></div>
+<div class="absolute inset-x-0 bottom-0 px-4 pb-5 flex items-end gap-4">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-teal-glow/40 shadow-glow-teal shrink-0">
+<img src="https://picsum.photos/seed/arijitsingh/300/300" class="w-full h-full object-cover"/>
+</div>
+<div class="pb-1">
+<div class="flex items-center gap-1 text-teal-glow mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1">verified</span>
+<span class="font-bold text-[9px] uppercase tracking-wider">Verified Artist</span>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight">Arijit Singh</h1>
+</div>
+</div>
+</div>
+
+<div class="px-4 pt-5">
+<!-- Stats -->
+<div class="flex gap-6 mb-5">
+<div class="flex flex-col">
+<span class="text-lg font-bold font-mono text-teal-glow">38.4M</span>
+<span class="text-[10px] text-mist">Monthly Listeners</span>
+</div>
+<div class="flex flex-col border-l border-teal-glow/10 pl-6">
+<span class="text-lg font-bold font-mono text-teal-glow">12.5M</span>
+<span class="text-[10px] text-mist">Followers</span>
+</div>
+</div>
+
+<!-- CTAs -->
+<div class="flex items-center gap-3 mb-7">
+<a href="now-playing.html" class="flex-1 h-12 bg-teal-glow text-ink rounded-full font-bold text-sm flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-glow-teal">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1">play_arrow</span> Play
+</a>
+<button data-following="false" onclick="toggleFollowLabel(this)" class="flex-1 h-12 border border-teal-glow/20 bg-ink-raised rounded-full font-bold text-sm flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-[20px]" data-follow-icon>person_add</span> <span data-follow-label>Follow</span>
+</button>
+</div>
+
+<!-- Bio -->
+<div class="mb-8">
+<h2 class="text-[14px] font-bold mb-2">About</h2>
+<p class="text-[12.5px] text-mist leading-relaxed line-clamp-3">Arijit Singh is an Indian playback singer and music composer. Widely regarded as one of the most successful and versatile voices in Indian music, known for his emotive, unadorned delivery.</p>
+<button class="text-[11px] font-bold text-teal-glow uppercase mt-1.5">Read More</button>
+</div>
+
+<!-- Popular songs -->
+<section class="mb-9">
+<div class="flex justify-between items-center mb-3">
+<h2 class="text-[14px] font-bold">Popular Songs</h2>
+<button class="text-[10px] font-bold text-mist uppercase tracking-wider">See All</button>
+</div>
+<div class="space-y-1">
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight bg-ink-raised/60 active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-teal-glow">
+<span class="waveform inline-flex"><span class="played h-2"></span><span class="played h-3"></span><span class="played h-1.5"></span></span>
+</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/tumhiho/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Tum Hi Ho</h3><p class="text-[11px] text-mist truncate">Aashiqui 2</p></div>
+<span class="text-[11px] font-mono text-mist">4:22</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-mist">2</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/agartumsaathho/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Agar Tum Saath Ho</h3><p class="text-[11px] text-mist truncate">Tamasha</p></div>
+<span class="text-[11px] font-mono text-mist">5:41</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-mist">3</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/channamereya/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Channa Mereya</h3><p class="text-[11px] text-mist truncate">Ae Dil Hai Mushkil</p></div>
+<span class="text-[11px] font-mono text-mist">4:49</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+</div>
+</section>
+
+<!-- Albums -->
+<section class="mb-9">
+<div class="flex justify-between items-center mb-3.5">
+<h2 class="text-[14px] font-bold">Albums &amp; Singles</h2>
+<button class="text-[10px] font-bold text-mist uppercase tracking-wider">See All</button>
+</div>
+<div class="flex gap-3 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-1">
+<div class="flex-none w-28 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/aashiqui2/300/300" class="w-full h-full object-cover" alt="Aashiqui 2"/>
+</div>
+<h4 class="text-[11.5px] font-bold truncate">Aashiqui 2</h4>
+<p class="text-[10px] text-mist font-mono">2013</p>
+</div>
+<div class="flex-none w-28 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/adhm/300/300" class="w-full h-full object-cover" alt="Ae Dil Hai Mushkil"/>
+</div>
+<h4 class="text-[11.5px] font-bold truncate">Ae Dil Hai Mushkil</h4>
+<p class="text-[10px] text-mist font-mono">2016</p>
+</div>
+<div class="flex-none w-28 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/kabirsingh/300/300" class="w-full h-full object-cover" alt="Kabir Singh"/>
+</div>
+<h4 class="text-[11.5px] font-bold truncate">Kabir Singh</h4>
+<p class="text-[10px] text-mist font-mono">2019</p>
+</div>
+<div class="flex-none w-28 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/brahmastra/300/300" class="w-full h-full object-cover" alt="Brahmastra"/>
+</div>
+<h4 class="text-[11.5px] font-bold truncate">Brahmastra</h4>
+<p class="text-[10px] text-mist font-mono">2022</p>
+</div>
+</div>
+</section>
+
+<!-- Related artists -->
+<section>
+<h2 class="text-[14px] font-bold mb-3.5">Fans Also Like</h2>
+<div class="flex gap-5 overflow-x-auto no-scrollbar pb-1">
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/armaanmalik/200/200" class="w-full h-full object-cover" alt="Armaan Malik"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Armaan Malik</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/jubinnautiyal/200/200" class="w-full h-full object-cover" alt="Jubin Nautiyal"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Jubin Nautiyal</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/atifaslam/200/200" class="w-full h-full object-cover" alt="Atif Aslam"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Atif Aslam</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/kkmusic/200/200" class="w-full h-full object-cover" alt="KK"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">KK</h4>
+</a>
+</div>
+</section>
+</div>
+</main>
+
+</div>
+</div>
+<script src="shared/follow-toggle.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Your Daily Mix</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<div class="flex items-center gap-3">
+<a href="home.html" class="w-9 h-9 -ml-1.5 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h1 class="text-[16px] font-extrabold tracking-tight">Your Daily Mix</h1>
+</div>
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">sort</span>
+</button>
+</header>
+
+<main class="pt-20 pb-10 px-4 no-scrollbar">
+
+<p class="text-[11px] font-mono text-mist mb-5">12 tracks &middot; <span class="text-teal-glow">refreshed today</span></p>
+
+<div class="flex items-center gap-3 mb-8">
+<a href="now-playing.html" class="flex-1 h-12 bg-teal-glow text-ink rounded-full font-bold text-sm flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-glow-teal">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1">play_arrow</span> Play All
+</a>
+<button class="w-12 h-12 border border-teal-glow/20 bg-ink-raised rounded-full flex items-center justify-center active:scale-[0.98] transition-transform shrink-0">
+<span class="material-symbols-outlined text-[20px] text-teal-glow">shuffle</span>
+</button>
+</div>
+
+<div class="grid grid-cols-3 gap-3">
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/khat/300/300" class="w-full h-full object-cover" alt="Khat"/>
+<div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-1.5 right-1.5 w-7 h-7 bg-teal-glow rounded-full flex items-center justify-center shadow-glow-teal">
+<svg class="w-3.5 h-3.5 text-ink ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+</span>
+</div>
+<h4 class="text-[12px] font-bold truncate">Khat</h4>
+<p class="text-[10px] text-mist truncate">Navjot Ahuja</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/sitaare/300/300" class="w-full h-full object-cover" alt="Sitaare"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Sitaare</h4>
+<p class="text-[10px] text-mist truncate">Arijit Singh</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/alakh/300/300" class="w-full h-full object-cover" alt="Alakh Niranjan"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Alakh Niranjan</h4>
+<p class="text-[10px] text-mist truncate">Aditya</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/retrohits/300/300" class="w-full h-full object-cover" alt="Retro Hits"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Retro Hits</h4>
+<p class="text-[10px] text-mist truncate">Kishore Kumar</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/gehrahua/300/300" class="w-full h-full object-cover" alt="Gehra Hua"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Gehra Hua</h4>
+<p class="text-[10px] text-mist truncate">Shashwat Sachdev</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/kesariya/300/300" class="w-full h-full object-cover" alt="Kesariya"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Kesariya</h4>
+<p class="text-[10px] text-mist truncate">Arijit Singh</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/raabta/300/300" class="w-full h-full object-cover" alt="Raabta"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Raabta</h4>
+<p class="text-[10px] text-mist truncate">Pritam</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/terabanjaunga/300/300" class="w-full h-full object-cover" alt="Tera Ban Jaunga"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Tera Ban Jaunga</h4>
+<p class="text-[10px] text-mist truncate">Akhil Sachdeva</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/vekamleya/300/300" class="w-full h-full object-cover" alt="Ve Kamleya"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Ve Kamleya</h4>
+<p class="text-[10px] text-mist truncate">Arijit Singh, Shreya Ghoshal</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/obedardeya/300/300" class="w-full h-full object-cover" alt="O Bedardeya"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">O Bedardeya</h4>
+<p class="text-[10px] text-mist truncate">Arijit Singh</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/heeriye/300/300" class="w-full h-full object-cover" alt="Heeriye"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Heeriye</h4>
+<p class="text-[10px] text-mist truncate">Jasleen Royal</p>
+</a>
+
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/kabira/300/300" class="w-full h-full object-cover" alt="Kabira"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Kabira</h4>
+<p class="text-[10px] text-mist truncate">Tochi Raina</p>
+</a>
+
+</div>
+</main>
+
+</div>
+</div>
+</body>
+</html>

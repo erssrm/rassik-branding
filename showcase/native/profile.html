@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<script src="shared/language.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<h1 class="text-lg font-extrabold tracking-tight">Profile</h1>
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+</button>
+</header>
+
+<main class="pt-20 pb-32 px-4 no-scrollbar">
+
+<!-- User card -->
+<div class="flex flex-col items-center text-center mb-7">
+<div class="relative mb-3">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-teal-glow/30 shadow-glow-teal">
+<img src="https://picsum.photos/seed/arjunsharma/300/300" class="w-full h-full object-cover"/>
+</div>
+<button class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-teal-glow text-ink flex items-center justify-center border-2 border-ink active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight">Arjun Sharma</h2>
+<p class="text-[12px] text-mist mt-0.5">+91 98765 43210 &middot; Mumbai, India</p>
+
+<div class="flex items-center gap-6 mt-5 bg-ink-raised border border-teal-glow/10 rounded-2xl px-6 py-3">
+<div class="text-center"><p class="text-[15px] font-bold font-mono text-teal-glow">124</p><p class="text-[9px] text-mist uppercase tracking-wider">Playlists</p></div>
+<div class="w-px h-8 bg-teal-glow/10"></div>
+<div class="text-center"><p class="text-[15px] font-bold font-mono text-teal-glow">8.2k</p><p class="text-[9px] text-mist uppercase tracking-wider">Followers</p></div>
+<div class="w-px h-8 bg-teal-glow/10"></div>
+<div class="text-center"><p class="text-[15px] font-bold font-mono text-teal-glow">450</p><p class="text-[9px] text-mist uppercase tracking-wider">Following</p></div>
+</div>
+</div>
+
+<!-- Account group -->
+<div class="mb-5">
+<p class="text-[10px] font-bold text-mist-dim uppercase tracking-widest mb-2 px-1">Account</p>
+<div class="bg-ink-raised rounded-2xl border border-teal-glow/10 overflow-hidden">
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors border-b border-ink/40">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">person</span>
+<span class="flex-1 text-[13px] font-semibold">Edit Profile</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">shield</span>
+<span class="flex-1 text-[13px] font-semibold">Privacy &amp; Security</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+</div>
+</div>
+
+<!-- Preferences group -->
+<div class="mb-5">
+<p class="text-[10px] font-bold text-mist-dim uppercase tracking-widest mb-2 px-1">Preferences</p>
+<div class="bg-ink-raised rounded-2xl border border-teal-glow/10 overflow-hidden">
+<a href="appearance.html" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors border-b border-ink/40">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">dark_mode</span>
+<span class="flex-1 text-[13px] font-semibold">Appearance</span>
+<span id="appearanceValue" class="text-[11px] font-mono text-mist mr-1">Dark</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+<a href="language.html" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">translate</span>
+<span class="flex-1 text-[13px] font-semibold">Language</span>
+<span id="languageValue" class="text-[11px] font-mono text-mist mr-1">English</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+</div>
+</div>
+
+<!-- Playback group -->
+<div class="mb-5">
+<p class="text-[10px] font-bold text-mist-dim uppercase tracking-widest mb-2 px-1">Playback</p>
+<div class="bg-ink-raised rounded-2xl border border-teal-glow/10 overflow-hidden">
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors border-b border-ink/40">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">high_quality</span>
+<span class="flex-1 text-[13px] font-semibold">Audio Quality</span>
+<span class="text-[11px] font-mono text-mist mr-1">High</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors border-b border-ink/40">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">download</span>
+<span class="flex-1 text-[13px] font-semibold">Downloads</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">equalizer</span>
+<span class="flex-1 text-[13px] font-semibold">Equalizer</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+</div>
+</div>
+
+<!-- About group -->
+<div class="mb-7">
+<p class="text-[10px] font-bold text-mist-dim uppercase tracking-widest mb-2 px-1">About</p>
+<div class="bg-ink-raised rounded-2xl border border-teal-glow/10 overflow-hidden">
+<a href="#" class="flex items-center gap-3 px-4 py-3.5 active:bg-ink-raised-2 transition-colors border-b border-ink/40">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">help</span>
+<span class="flex-1 text-[13px] font-semibold">Help &amp; Support</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">chevron_right</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-3.5">
+<span class="material-symbols-outlined text-teal-glow text-[19px]">info</span>
+<span class="flex-1 text-[13px] font-semibold">App Version</span>
+<span class="text-[11px] font-mono text-mist">v1.0.0</span>
+</div>
+</div>
+</div>
+
+<button class="w-full py-3 rounded-full border border-teal-glow/15 text-mist text-[13px] font-bold active:bg-ink-raised transition-colors">Sign Out</button>
+
+</main>
+
+<nav class="tab-bar h-24 glass-darker border-t border-teal-glow/10 flex items-start px-1 pt-3 z-50">
+<a href="home.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a href="search.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">search</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Search</span>
+</a>
+
+<a href="now-playing.html" aria-label="Open player" class="flex-1 flex flex-col items-center justify-center text-mist active:text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1">play_circle</span>
+</a>
+
+<a href="library.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">library_music</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Library</span>
+</a>
+<a href="profile.html" class="flex-1 flex flex-col items-center gap-1 text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1">account_circle</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+
+</div>
+</div>
+<script>
+  var THEME_LABELS = { light: 'Light', dark: 'Dark', system: 'System' };
+  document.getElementById('appearanceValue').textContent = THEME_LABELS[RassikTheme.get()] || 'Dark';
+  document.getElementById('languageValue').textContent = RassikLanguage.find(RassikLanguage.get()).english;
+</script>
+</body>
+</html>

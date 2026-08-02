@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+<style>
+  .lib-tab { color: var(--c-text-faint); position: relative; }
+  .lib-tab[data-active="true"] { color: var(--c-accent); }
+  .lib-tab[data-active="true"]::after {
+    content: ''; position: absolute; left: 8px; right: 8px; bottom: -1px; height: 2px;
+    background: var(--c-accent); border-radius: 2px; box-shadow: 0 0 8px 0 var(--c-accent);
+  }
+</style>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<h1 class="text-lg font-extrabold tracking-tight">Your Library</h1>
+<div class="flex items-center gap-1">
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</header>
+
+<main class="pt-20 pb-32 px-4 no-scrollbar">
+
+<!-- Tabs -->
+<div class="flex border-b border-teal-glow/10 mb-6">
+<button type="button" data-lib-tab="playlists" data-active="true" onclick="switchLibTab(this)" class="lib-tab flex-1 pb-3 text-[12.5px] font-bold text-center transition-colors">Playlists</button>
+<button type="button" data-lib-tab="downloaded" data-active="false" onclick="switchLibTab(this)" class="lib-tab flex-1 pb-3 text-[12.5px] font-bold text-center transition-colors">Downloaded</button>
+<button type="button" data-lib-tab="artists" data-active="false" onclick="switchLibTab(this)" class="lib-tab flex-1 pb-3 text-[12.5px] font-bold text-center transition-colors">Artists</button>
+</div>
+
+<!-- Playlists panel -->
+<div id="panel-playlists" class="lib-panel">
+
+<!-- New playlist -->
+<button class="w-full flex items-center gap-3 p-3 mb-5 rounded-round-eight border border-dashed border-teal-glow/25 active:bg-ink-raised transition-colors">
+<div class="w-11 h-11 rounded-lg bg-ink-raised border border-teal-glow/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-teal-glow text-[20px]">add</span>
+</div>
+<span class="text-[13px] font-bold text-ink-text/90">Create New Playlist</span>
+</button>
+
+<div class="space-y-1">
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-14 h-14 rounded-lg bg-gradient-to-br from-teal-glow/30 to-amber-deep/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-teal-glow">graphic_eq</span>
+</div>
+<div class="flex-1 min-w-0"><h3 class="text-[13.5px] font-bold truncate">Morning Beats</h3><p class="text-[11px] text-mist font-mono">48 songs</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-14 h-14 rounded-lg bg-gradient-to-br from-amber-deep/30 to-teal-glow/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-amber-glow">nightlife</span>
+</div>
+<div class="flex-1 min-w-0"><h3 class="text-[13.5px] font-bold truncate">City Lights</h3><p class="text-[11px] text-mist font-mono">24 songs</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-14 h-14 rounded-lg bg-gradient-to-br from-teal-glow/30 to-teal-glow/5 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-teal-glow">music_note</span>
+</div>
+<div class="flex-1 min-w-0"><h3 class="text-[13.5px] font-bold truncate">Acoustic Soul</h3><p class="text-[11px] text-mist font-mono">112 songs</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-14 h-14 rounded-lg bg-gradient-to-br from-amber-deep/25 to-amber-deep/5 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-amber-glow" style="font-variation-settings: 'FILL' 1">favorite</span>
+</div>
+<div class="flex-1 min-w-0"><h3 class="text-[13.5px] font-bold truncate">Liked Songs</h3><p class="text-[11px] text-mist font-mono">65 songs</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-14 h-14 rounded-lg bg-gradient-to-br from-teal-glow/20 to-amber-deep/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-teal-glow">temple_hindu</span>
+</div>
+<div class="flex-1 min-w-0"><h3 class="text-[13.5px] font-bold truncate">Bhajans &amp; Devotional</h3><p class="text-[11px] text-mist font-mono">31 songs</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</div>
+</div>
+
+</div>
+
+<!-- Downloaded panel -->
+<div id="panel-downloaded" class="lib-panel hidden">
+
+<p class="text-[11px] font-mono text-mist mb-4">24 downloads &middot; <span class="text-teal-glow">1.2 GB used</span></p>
+
+<div class="space-y-1">
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/tumhiho/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Tum Hi Ho</h3><p class="text-[11px] text-mist truncate">Arijit Singh</p></div>
+<span class="material-symbols-outlined text-teal-glow text-[18px]">download_done</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/kesariya/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Kesariya</h3><p class="text-[11px] text-mist truncate">Arijit Singh</p></div>
+<span class="material-symbols-outlined text-teal-glow text-[18px]">download_done</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/raabta/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Raabta</h3><p class="text-[11px] text-mist truncate">Pritam</p></div>
+<span class="material-symbols-outlined text-teal-glow text-[18px]">download_done</span>
+</div>
+<div class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/channamereya/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Channa Mereya</h3><p class="text-[11px] text-mist truncate">Arijit Singh</p></div>
+<span class="material-symbols-outlined text-teal-glow text-[18px]">download_done</span>
+</div>
+</div>
+
+</div>
+
+<!-- Artists panel -->
+<div id="panel-artists" class="lib-panel hidden">
+
+<div class="space-y-1">
+<a href="artist-details.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0"><img src="https://picsum.photos/seed/arijitsingh/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1"><h3 class="text-[13px] font-bold truncate">Arijit Singh</h3><span class="material-symbols-outlined text-teal-glow text-[14px]" style="font-variation-settings: 'FILL' 1">verified</span></div>
+<p class="text-[11px] text-mist font-mono">38.4M listeners</p>
+</div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</a>
+<a href="artist-details.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0"><img src="https://picsum.photos/seed/shreyaghoshal/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1"><h3 class="text-[13px] font-bold truncate">Shreya Ghoshal</h3><span class="material-symbols-outlined text-teal-glow text-[14px]" style="font-variation-settings: 'FILL' 1">verified</span></div>
+<p class="text-[11px] text-mist font-mono">27.9M listeners</p>
+</div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</a>
+<a href="artist-details.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0"><img src="https://picsum.photos/seed/pritam/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1"><h3 class="text-[13px] font-bold truncate">Pritam</h3><span class="material-symbols-outlined text-teal-glow text-[14px]" style="font-variation-settings: 'FILL' 1">verified</span></div>
+<p class="text-[11px] text-mist font-mono">14.6M listeners</p>
+</div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</a>
+<a href="artist-details.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0"><img src="https://picsum.photos/seed/jasleenroyal/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0">
+<h3 class="text-[13px] font-bold truncate">Jasleen Royal</h3>
+<p class="text-[11px] text-mist font-mono">8.3M listeners</p>
+</div>
+<span class="material-symbols-outlined text-mist-dim text-[20px]">chevron_right</span>
+</a>
+</div>
+
+</div>
+
+</main>
+
+<nav class="tab-bar h-24 glass-darker border-t border-teal-glow/10 flex items-start px-1 pt-3 z-50">
+<a href="home.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a href="search.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">search</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Search</span>
+</a>
+
+<a href="now-playing.html" aria-label="Open player" class="flex-1 flex flex-col items-center justify-center text-mist active:text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1">play_circle</span>
+</a>
+
+<a href="library.html" class="flex-1 flex flex-col items-center gap-1 text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1">library_music</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Library</span>
+</a>
+<a href="profile.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+
+</div>
+</div>
+<script>
+  function switchLibTab(btn) {
+    var target = btn.getAttribute('data-lib-tab');
+    document.querySelectorAll('.lib-tab').forEach(function (t) {
+      t.setAttribute('data-active', t === btn ? 'true' : 'false');
+    });
+    document.querySelectorAll('.lib-panel').forEach(function (p) {
+      p.classList.toggle('hidden', p.id !== 'panel-' + target);
+    });
+  }
+</script>
+</body>
+</html>

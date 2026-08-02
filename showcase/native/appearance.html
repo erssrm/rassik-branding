@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Appearance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+<style>
+  .theme-card { border: 1px solid rgba(192,193,255,0.10); }
+  .theme-card[data-selected="true"] { border-color: var(--c-accent); background: var(--c-surface); }
+  .theme-card[data-selected="true"] .theme-check { color: var(--c-accent); }
+  .theme-card:not([data-selected="true"]) .theme-check { color: var(--c-text-faint); }
+</style>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<div class="flex items-center gap-3">
+<a href="profile.html" class="w-9 h-9 -ml-1.5 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h1 class="text-[16px] font-extrabold tracking-tight">Appearance</h1>
+</div>
+</header>
+
+<main class="pt-20 pb-10 px-4 no-scrollbar">
+
+<p class="text-[10px] font-bold text-amber-glow uppercase tracking-widest mb-1">Display</p>
+<h2 class="text-2xl font-extrabold tracking-tight mb-6">Pick a look</h2>
+
+<div class="space-y-3">
+
+<button type="button" data-theme-option="light" onclick="pickTheme('light')" class="theme-card w-full flex items-center gap-4 p-3 rounded-round-eight active:scale-[0.98] transition-transform">
+<div class="w-14 h-20 rounded-lg overflow-hidden shrink-0 shadow-sm" style="background:#faf9f9;">
+<div style="background:#ffffff;height:16px;border-bottom:1px solid #e9e8e8;"></div>
+<div style="background:#e9e8e8;height:6px;width:70%;margin:8px auto 5px;border-radius:3px;"></div>
+<div style="background:#4649d4;height:6px;width:45%;margin:0 auto 5px;border-radius:3px;"></div>
+<div style="background:#e9e8e8;height:6px;width:55%;margin:0 auto;border-radius:3px;"></div>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Light</p>
+<p class="text-[11px] text-mist">Bright canvas for daytime browsing</p>
+</div>
+<span class="material-symbols-outlined theme-check" data-theme-check>radio_button_unchecked</span>
+</button>
+
+<button type="button" data-theme-option="dark" onclick="pickTheme('dark')" class="theme-card w-full flex items-center gap-4 p-3 rounded-round-eight active:scale-[0.98] transition-transform">
+<div class="w-14 h-20 rounded-lg overflow-hidden shrink-0 shadow-sm" style="background:#0C1917;">
+<div style="background:#132B26;height:16px;border-bottom:1px solid rgba(192,193,255,0.12);"></div>
+<div style="background:#1B3A33;height:6px;width:70%;margin:8px auto 5px;border-radius:3px;"></div>
+<div style="background:#c0c1ff;height:6px;width:45%;margin:0 auto 5px;border-radius:3px;"></div>
+<div style="background:#1B3A33;height:6px;width:55%;margin:0 auto;border-radius:3px;"></div>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Dark</p>
+<p class="text-[11px] text-mist">The Night Session — dim and immersive</p>
+</div>
+<span class="material-symbols-outlined theme-check" data-theme-check>radio_button_unchecked</span>
+</button>
+
+<button type="button" data-theme-option="system" onclick="pickTheme('system')" class="theme-card w-full flex items-center gap-4 p-3 rounded-round-eight active:scale-[0.98] transition-transform">
+<div class="w-14 h-20 rounded-lg overflow-hidden shrink-0 shadow-sm relative">
+<div class="absolute inset-0" style="background:#faf9f9; clip-path: polygon(0 0, 100% 0, 0 100%);"></div>
+<div class="absolute inset-0" style="background:#0C1917; clip-path: polygon(100% 0, 100% 100%, 0 100%);"></div>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Match System</p>
+<p class="text-[11px] text-mist">Follows your device's appearance setting</p>
+</div>
+<span class="material-symbols-outlined theme-check" data-theme-check>radio_button_unchecked</span>
+</button>
+
+</div>
+
+<p class="text-[11px] text-mist-dim leading-relaxed mt-6">Changes apply immediately across Rassik — this preview screen included.</p>
+
+</main>
+
+</div>
+</div>
+<script>
+  function refreshSelection() {
+    var current = RassikTheme.get();
+    document.querySelectorAll('.theme-card').forEach(function (card) {
+      var selected = card.getAttribute('data-theme-option') === current;
+      card.setAttribute('data-selected', selected ? 'true' : 'false');
+      card.querySelector('[data-theme-check]').textContent = selected ? 'check_circle' : 'radio_button_unchecked';
+    });
+  }
+  function pickTheme(pref) {
+    RassikTheme.set(pref);
+    refreshSelection();
+  }
+  refreshSelection();
+</script>
+</body>
+</html>

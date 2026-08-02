@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Top Artists</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<div class="flex items-center gap-3">
+<a href="home.html" class="w-9 h-9 -ml-1.5 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h1 class="text-[16px] font-extrabold tracking-tight">Top Artists</h1>
+</div>
+</header>
+
+<main class="pt-20 pb-10 px-4 no-scrollbar">
+
+<div class="flex justify-between items-end mb-6">
+<div>
+<p class="text-[10px] font-bold text-amber-glow uppercase tracking-widest mb-1">Curated Selection</p>
+<h2 class="text-2xl font-extrabold tracking-tight">This Week's Voices</h2>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-teal-glow/15 bg-ink-raised text-[11px] font-bold text-mist shrink-0 active:scale-95 transition-transform">
+Filter <span class="material-symbols-outlined text-[15px]">filter_list</span>
+</button>
+</div>
+
+<div class="space-y-3">
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/arijitsingh/200/200" class="w-full h-full object-cover" alt="Arijit Singh"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Arijit Singh</h3>
+<span class="material-symbols-outlined text-teal-glow text-[15px]" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+<p class="text-[11px] font-mono text-mist">38.4M listeners</p>
+</div>
+<button data-following="false" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-teal-glow text-ink text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Follow</button>
+</a>
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/badshah/200/200" class="w-full h-full object-cover" alt="Badshah"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Badshah</h3>
+<span class="material-symbols-outlined text-teal-glow text-[15px]" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+<p class="text-[11px] font-mono text-mist">21.7M listeners</p>
+</div>
+<button data-following="true" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-ink-raised-2 text-ink-text border border-teal-glow/20 text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Following</button>
+</a>
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/nehakakkar/200/200" class="w-full h-full object-cover" alt="Neha Kakkar"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Neha Kakkar</h3>
+<span class="material-symbols-outlined text-teal-glow text-[15px]" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+<p class="text-[11px] font-mono text-mist">19.2M listeners</p>
+</div>
+<button data-following="false" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-teal-glow text-ink text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Follow</button>
+</a>
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/shreyaghoshal/200/200" class="w-full h-full object-cover" alt="Shreya Ghoshal"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Shreya Ghoshal</h3>
+<span class="material-symbols-outlined text-teal-glow text-[15px]" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+<p class="text-[11px] font-mono text-mist">27.9M listeners</p>
+</div>
+<button data-following="false" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-teal-glow text-ink text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Follow</button>
+</a>
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/pritam/200/200" class="w-full h-full object-cover" alt="Pritam"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Pritam</h3>
+<span class="material-symbols-outlined text-teal-glow text-[15px]" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+<p class="text-[11px] font-mono text-mist">14.6M listeners</p>
+</div>
+<button data-following="false" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-teal-glow text-ink text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Follow</button>
+</a>
+
+<a href="artist-details.html" class="flex items-center gap-4 bg-ink-raised p-3 rounded-round-eight border border-teal-glow/10 active:scale-[0.98] transition-transform">
+<div class="w-16 h-16 rounded-full overflow-hidden shrink-0 border border-teal-glow/20">
+<img src="https://picsum.photos/seed/jasleenroyal/200/200" class="w-full h-full object-cover" alt="Jasleen Royal"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h3 class="font-bold truncate">Jasleen Royal</h3>
+</div>
+<p class="text-[11px] font-mono text-mist">8.3M listeners</p>
+</div>
+<button data-following="false" onclick="toggleFollow(this, event)" class="px-4 py-1.5 bg-teal-glow text-ink text-[12px] font-bold rounded-full shrink-0 active:scale-95 transition-transform">Follow</button>
+</a>
+
+</div>
+</main>
+
+</div>
+</div>
+<script src="shared/follow-toggle.js"></script>
+</body>
+</html>

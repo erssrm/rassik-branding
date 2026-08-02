@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rasik Admin | Tracks</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="font-sans theme-transition">
+<div class="browser-frame">
+<div class="browser-titlebar">
+<div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+<div class="browser-url"><span class="material-symbols-outlined text-[12px]">lock</span>localhost:3001/dashboard/tracks</div>
+</div>
+<div class="browser-viewport">
+<div class="flex min-h-full bg-surface">
+
+<aside class="hidden md:flex w-64 flex-col bg-surface p-6 shrink-0">
+<div class="flex items-center gap-2.5 mb-8 px-2">
+<img src="https://api.dicebear.com/7.x/shapes/svg?seed=rasik&backgroundColor=transparent" class="w-8 h-8 rounded-lg" alt="Rasik"/>
+<span class="text-title-md font-extrabold tracking-tight text-on-surface">Rasik Admin</span>
+</div>
+<nav class="flex-1 space-y-1">
+<a href="dashboard.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">dashboard</span>Dashboard</a>
+<a href="artists.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">mic</span>Artists</a>
+<a href="albums.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">album</span>Albums</a>
+<a href="tracks.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold bg-primary/10 text-primary"><span class="material-symbols-outlined text-[20px]">music_note</span>Tracks</a>
+<a href="playlists.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">queue_music</span>Playlists</a>
+<a href="genres.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">sell</span>Genres</a>
+<a href="seo.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">search</span>SEO</a>
+<a href="users.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">group</span>Users</a>
+</nav>
+<a href="index.html" class="flex items-center gap-2 px-4 py-2 text-[11px] font-bold text-secondary hover:text-primary transition-colors"><span class="material-symbols-outlined text-[16px]">arrow_back</span>Design Gallery</a>
+</aside>
+
+<div class="flex-1 flex flex-col min-w-0 bg-surface-container/30">
+<header class="sticky top-0 z-30 flex items-center justify-between gap-6 px-8 py-4 bg-surface/80 backdrop-blur-xl shadow-elevation-1">
+<div>
+<h1 class="text-lg font-bold text-on-surface leading-tight">Track Management</h1>
+<p class="text-xs text-secondary mt-0.5">Review, edit, and manage the platform's global music library.</p>
+</div>
+<div class="flex items-center gap-5">
+<div class="flex items-center gap-1.5">
+<button onclick="window.RasikTheme.set(window.RasikTheme.resolve(window.RasikTheme.get())==='dark'?'light':'dark')" class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button>
+<button class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button>
+<button class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">apps</span></button>
+</div>
+<div class="h-8 w-px bg-primary/20"></div>
+<div class="flex items-center gap-3">
+<span class="text-right hidden sm:block"><p class="text-xs font-bold text-on-surface leading-tight">admin</p><p class="text-[10px] text-secondary">Super Admin</p></span>
+<div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary text-sm font-bold">A</div>
+</div>
+</div>
+</header>
+
+<main class="flex-1 p-8 space-y-6 max-w-[1280px] w-full mx-auto">
+
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-primary/10 hover:shadow-elevation-2 hover:scale-[1.01] transition-all">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-primary/20 text-primary"><span class="material-symbols-outlined text-[22px]">library_music</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">37</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Total Tracks</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-primary/10 hover:shadow-elevation-2 hover:scale-[1.01] transition-all">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-primary/20 text-primary"><span class="material-symbols-outlined text-[22px]">check_circle</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">34</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Published</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-tertiary/10 hover:shadow-elevation-2 hover:scale-[1.01] transition-all">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-tertiary/20 text-tertiary"><span class="material-symbols-outlined text-[22px]">edit_note</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">2</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Drafts</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-destructive/10 hover:shadow-elevation-2 hover:scale-[1.01] transition-all">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-destructive/20 text-destructive"><span class="material-symbols-outlined text-[22px]">visibility_off</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">1</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Unlisted</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-tertiary/10 hover:shadow-elevation-2 hover:scale-[1.01] transition-all">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-tertiary/20 text-tertiary"><span class="material-symbols-outlined text-[22px]">mic</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">10</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Artists</p></div>
+</div>
+</div>
+
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-3">
+<div class="relative"><select class="appearance-none bg-surface-container-lowest border-none rounded-xl text-xs font-semibold py-2.5 pl-3.5 pr-9 shadow-elevation-1 text-on-surface outline-none"><option>All Status</option><option>Published</option><option>Draft</option><option>Unlisted</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary text-[16px] pointer-events-none">expand_more</span></div>
+<div class="relative"><select class="appearance-none bg-surface-container-lowest border-none rounded-xl text-xs font-semibold py-2.5 pl-3.5 pr-9 shadow-elevation-1 text-on-surface outline-none"><option>All Genres</option><option>Classical Fusion</option><option>Folk</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary text-[16px] pointer-events-none">expand_more</span></div>
+<div class="relative"><select class="appearance-none bg-surface-container-lowest border-none rounded-xl text-xs font-semibold py-2.5 pl-3.5 pr-9 shadow-elevation-1 text-on-surface outline-none"><option>All Artists</option><option>Ritika Singh</option><option>Bomi Daroot</option></select><span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary text-[16px] pointer-events-none">expand_more</span></div>
+<div class="hidden lg:block w-px h-8 bg-outline-variant mx-1"></div>
+<div class="relative flex-1 max-w-sm">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-secondary text-[18px]">search</span>
+<input type="text" placeholder="Search tracks, artists, or IDs…" class="w-full bg-surface-container-lowest border-none rounded-xl text-sm py-2.5 pl-10 pr-4 shadow-elevation-1 placeholder:text-secondary focus:ring-2 focus:ring-primary outline-none"/>
+</div>
+<div class="flex-1"></div>
+<button class="px-5 py-2.5 bg-primary text-on-primary rounded-xl font-semibold text-sm flex items-center gap-2 shadow-lg shadow-primary/20 hover:shadow-primary/30 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>Add Track</button>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-elevation-1">
+<table class="w-full text-left border-collapse">
+<thead><tr class="bg-surface-container/30">
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Track</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Artist</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Genre</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Duration</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Status</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary">Released</th>
+<th class="px-6 py-4 text-[10px] uppercase tracking-widest font-bold text-secondary text-right">Actions</th>
+</tr></thead>
+<tbody class="divide-y divide-surface-container/40">
+
+<tr class="hover:bg-surface-container/10 transition-colors group">
+<td class="px-6 py-4"><div class="flex items-center gap-3"><img src="https://picsum.photos/seed/t1/80/80" class="w-11 h-11 rounded-lg object-cover"/><div><p class="text-[13px] font-bold text-on-surface">Daryl Ziemann Updated</p><p class="font-mono text-[11px] text-secondary">ID: trk-0adade</p></div></div></td>
+<td class="px-6 py-4 text-[13px] text-on-surface">Ritika Singh</td>
+<td class="px-6 py-4"><span class="text-[10px] font-bold uppercase tracking-wider text-tertiary bg-tertiary/10 px-2 py-1 rounded-md">Classical</span></td>
+<td class="px-6 py-4 font-mono text-xs text-on-surface">3:45</td>
+<td class="px-6 py-4"><span class="status-led status-led--live"><span class="led-dot"></span>Published</span></td>
+<td class="px-6 py-4 font-mono text-xs text-secondary">Jan 1, 2024</td>
+<td class="px-6 py-4 text-right"><button class="p-2 text-secondary rounded-lg hover:bg-surface-container hover:text-primary opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></td>
+</tr>
+
+<tr class="hover:bg-surface-container/10 transition-colors group">
+<td class="px-6 py-4"><div class="flex items-center gap-3"><img src="https://picsum.photos/seed/t2/80/80" class="w-11 h-11 rounded-lg object-cover"/><div><p class="text-[13px] font-bold text-on-surface">Alejandro Reynolds</p><p class="font-mono text-[11px] text-secondary">ID: trk-1kdda9e</p></div></div></td>
+<td class="px-6 py-4 text-[13px] text-on-surface">Ritika Singh</td>
+<td class="px-6 py-4"><span class="text-[10px] font-bold uppercase tracking-wider text-tertiary bg-tertiary/10 px-2 py-1 rounded-md">Classical</span></td>
+<td class="px-6 py-4 font-mono text-xs text-on-surface">3:45</td>
+<td class="px-6 py-4"><span class="status-led status-led--live"><span class="led-dot"></span>Published</span></td>
+<td class="px-6 py-4 font-mono text-xs text-secondary">Jan 1, 2024</td>
+<td class="px-6 py-4 text-right"><button class="p-2 text-secondary rounded-lg hover:bg-surface-container hover:text-primary opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></td>
+</tr>
+
+<tr class="hover:bg-surface-container/10 transition-colors group">
+<td class="px-6 py-4"><div class="flex items-center gap-3"><img src="https://picsum.photos/seed/t3/80/80" class="w-11 h-11 rounded-lg object-cover"/><div><p class="text-[13px] font-bold text-on-surface">Stanley Dooley Updated</p><p class="font-mono text-[11px] text-secondary">ID: trk-3fa8ce</p></div></div></td>
+<td class="px-6 py-4 text-[13px] text-on-surface">Ritika Singh</td>
+<td class="px-6 py-4"><span class="text-[10px] font-bold uppercase tracking-wider text-tertiary bg-tertiary/10 px-2 py-1 rounded-md">Classical</span></td>
+<td class="px-6 py-4 font-mono text-xs text-on-surface">3:45</td>
+<td class="px-6 py-4"><span class="status-led status-led--live"><span class="led-dot"></span>Published</span></td>
+<td class="px-6 py-4 font-mono text-xs text-secondary">Jan 1, 2024</td>
+<td class="px-6 py-4 text-right"><button class="p-2 text-secondary rounded-lg hover:bg-surface-container hover:text-primary opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></td>
+</tr>
+
+<tr class="hover:bg-surface-container/10 transition-colors group">
+<td class="px-6 py-4"><div class="flex items-center gap-3"><img src="https://picsum.photos/seed/t4/80/80" class="w-11 h-11 rounded-lg object-cover"/><div><p class="text-[13px] font-bold text-on-surface">Test track testing again</p><p class="font-mono text-[11px] text-secondary">ID: trk-unlist01</p></div></div></td>
+<td class="px-6 py-4 text-[13px] text-on-surface">Ritika Singh</td>
+<td class="px-6 py-4"><span class="text-[10px] font-bold uppercase tracking-wider text-tertiary bg-tertiary/10 px-2 py-1 rounded-md">Classical</span></td>
+<td class="px-6 py-4 font-mono text-xs text-on-surface">4:00</td>
+<td class="px-6 py-4"><span class="status-led status-led--attention"><span class="led-dot"></span>Unlisted</span></td>
+<td class="px-6 py-4 font-mono text-xs text-secondary">Jul 10, 2026</td>
+<td class="px-6 py-4 text-right"><button class="p-2 text-secondary rounded-lg hover:bg-surface-container hover:text-primary opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></td>
+</tr>
+
+<tr class="hover:bg-surface-container/10 transition-colors group">
+<td class="px-6 py-4"><div class="flex items-center gap-3"><img src="https://picsum.photos/seed/t5/80/80" class="w-11 h-11 rounded-lg object-cover"/><div><p class="text-[13px] font-bold text-on-surface">Unnamed Collab (Draft)</p><p class="font-mono text-[11px] text-secondary">ID: trk-drf2e8</p></div></div></td>
+<td class="px-6 py-4 text-[13px] text-on-surface">Ed Sheeran</td>
+<td class="px-6 py-4"><span class="text-[10px] font-bold uppercase tracking-wider text-secondary bg-secondary/10 px-2 py-1 rounded-md">Dreamscape</span></td>
+<td class="px-6 py-4 font-mono text-xs text-on-surface">0:16</td>
+<td class="px-6 py-4"><span class="status-led status-led--pending"><span class="led-dot"></span>Draft</span></td>
+<td class="px-6 py-4 font-mono text-xs text-secondary">Feb 14, 2025</td>
+<td class="px-6 py-4 text-right"><button class="p-2 text-secondary rounded-lg hover:bg-surface-container hover:text-primary opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></td>
+</tr>
+
+</tbody>
+</table>
+<div class="flex items-center justify-between px-6 py-4 border-t border-outline-variant/20">
+<p class="text-xs text-secondary">Showing <span class="font-mono font-bold text-on-surface">5</span> of <span class="font-mono font-bold text-on-surface">37</span> tracks</p>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg text-secondary hover:bg-surface-container flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<button class="w-8 h-8 rounded-lg bg-primary/10 text-primary font-mono text-xs font-bold">1</button>
+<button class="w-8 h-8 rounded-lg text-secondary hover:bg-surface-container font-mono text-xs">2</button>
+<button class="w-8 h-8 rounded-lg text-secondary hover:bg-surface-container font-mono text-xs">3</button>
+<button class="w-8 h-8 rounded-lg text-secondary hover:bg-surface-container flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+
+</main>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
