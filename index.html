@@ -3,12 +3,136 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rassik — White-label streaming infrastructure</title>
-<meta name="description" content="Rassik is the full stack behind a modern music streaming platform — storefront, admin console, mobile apps, search, and the pipes underneath — deployed under your brand." />
+
+<title>Rassik — White-Label Music Streaming Platform for Businesses</title>
+<meta name="description" content="Rassik is a fully customizable, white-label music streaming platform — storefront, admin console, and native apps — deployed inside your own cloud, VPC, or on-premises infrastructure." />
+<meta name="keywords" content="white-label music streaming platform, custom music streaming software, music platform for businesses, streaming platform deployment, self-hosted music streaming platform, music admin console, white-label streaming app, VPC deployment music platform, on-premises streaming platform" />
+<meta name="author" content="Smruti Ranjan Mohanta" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#f8f9fd" />
+<link rel="canonical" href="https://rassik.io/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Rassik" />
+<meta property="og:title" content="Rassik — White-Label Music Streaming Platform for Businesses" />
+<meta property="og:description" content="A fully customizable music streaming platform — storefront, admin console, and native apps — deployed inside your own infrastructure. No hosting lock-in. No sales team, just a direct line." />
+<meta property="og:url" content="https://rassik.io/" />
+<meta property="og:image" content="https://rassik.io/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Rassik — white-label music streaming platform" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Rassik — White-Label Music Streaming Platform for Businesses" />
+<meta name="twitter:description" content="A fully customizable music streaming platform, deployed inside your own cloud, VPC, or on-premises infrastructure. Talk directly to the person who builds it." />
+<meta name="twitter:image" content="https://rassik.io/assets/og-image.png" />
+<meta name="twitter:image:alt" content="Rassik — white-label music streaming platform" />
+
+<link rel="icon" type="image/png" href="assets/logo/app-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rassik",
+  "url": "https://rassik.io/",
+  "logo": "https://rassik.io/assets/logo/app-icon.png",
+  "description": "Rassik designs, deploys, and configures a fully customizable, white-label music streaming platform inside a client's own cloud, VPC, or on-premises infrastructure.",
+  "email": "er.ssrm@gmail.com",
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+91-72049-95711",
+    "contactType": "sales",
+    "email": "er.ssrm@gmail.com",
+    "areaServed": "Worldwide",
+    "availableLanguage": ["English", "Hindi"]
+  }],
+  "sameAs": ["https://www.linkedin.com/in/erssrm"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Rassik",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Music Streaming Platform",
+  "operatingSystem": "Web, iOS, Android",
+  "description": "A fully customizable, white-label music streaming platform — storefront, admin console, and native apps — deployed inside a client's own cloud, VPC, or on-premises infrastructure.",
+  "offers": {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Pricing is scoped per deployment — contact for a quote."
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you host the platform for us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Rassik is deployed and configured entirely inside your own infrastructure — your cloud account, your VPC, or your on-premises servers. You retain full ownership and control of your data and environment at all times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the platform be customized to our business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Branding, catalog and licensing rules, subscription models, integrations, languages, and user roles are all configured around how your business actually operates — it is not a fixed template."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need our own engineering team to run it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The admin console is built for non-technical catalog and operations staff. Your engineering team only needs to get involved if you want to extend the platform further."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a sales team we'll be routed through?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You speak directly with the engineer building and deploying the platform, by call, WhatsApp, or email, from your first question through go-live and beyond."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What technology is the platform built on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A modern, production-proven stack — Next.js, PostgreSQL, Prisma, Meilisearch, Authentik/OIDC, and Expo for native apps — deployed behind Traefik with enforced HTTPS and rate limiting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does deployment take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your environment and customization scope. Most deployments go from environment review to a fully configured, branded platform in a matter of weeks, not months."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -16,17 +140,22 @@
 
 <header class="nav">
   <div class="nav-inner">
-    <a class="wordmark" href="#top">RASSIK</a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#platform">Platform</a>
+    <a class="wordmark" href="#top">
+      <img src="assets/logo/mark.png" alt="" class="wordmark-mark" width="26" height="26" />
+      <span>RASSIK</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#showcase">Platform</a>
       <a href="#architecture">Architecture</a>
+      <a href="#customization">Customization</a>
       <a href="#security">Security</a>
-      <a href="#deploy">Deployment</a>
-      <a href="#contact" class="nav-cta-mobile">Book a demo</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about">About</a>
+      <a href="tel:+917204995711" class="nav-cta-mobile">Call +91 72049 95711</a>
     </nav>
     <div class="nav-cta">
-      <a href="#contact" class="btn btn-ghost btn-sm">Talk to sales</a>
-      <a href="#contact" class="btn btn-primary btn-sm">Book a demo</a>
+      <a href="tel:+917204995711" class="btn btn-ghost btn-sm">Call now</a>
+      <a href="https://wa.me/917204995711?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20the%20Rassik%20platform." target="_blank" rel="noopener" class="btn btn-primary btn-sm">WhatsApp us</a>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -37,19 +166,24 @@
 <main id="main">
 
   <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
+  <section class="hero" id="top" aria-labelledby="hero-heading">
+    <div class="hero-grid" aria-hidden="true"></div>
     <div class="hero-waveform" id="heroWaveform" aria-hidden="true"></div>
     <div class="hero-veil" aria-hidden="true"></div>
     <div class="hero-content">
-      <p class="eyebrow">White-label streaming infrastructure</p>
-      <h1>Launch a streaming<br>platform. Not a<br><span class="hl">ten-person infra team.</span></h1>
-      <p class="hero-sub">Rassik is the full stack behind a modern music service — storefront, admin console, native mobile apps, and the plumbing underneath — deployed under your brand in weeks, not fiscal years.</p>
+      <p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>White-label music streaming platform</p>
+      <h1 id="hero-heading">One streaming platform.<br>Deployed in your infrastructure.<br><span class="hl">Shaped around your business.</span></h1>
+      <p class="hero-sub">Rassik is a complete, fully customizable music streaming platform — storefront, admin console, and native apps — built for record labels, streaming entrepreneurs, and media companies who want their own service without building one from the ground up. We deploy and configure it inside your cloud, your VPC, or your own data center — never ours.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#contact">Book a demo</a>
-        <a class="btn btn-ghost btn-lg" href="#architecture">See the architecture <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-primary btn-lg" href="https://wa.me/917204995711?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20the%20Rassik%20platform." target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost btn-lg" href="#showcase">See the platform live</a>
       </div>
     </div>
     <div class="signal-readout">
+      <div class="readout-item">
+        <span class="readout-value" data-count-to="4">0</span>
+        <span class="readout-label">Client surfaces, one catalog</span>
+      </div>
       <div class="readout-item">
         <span class="readout-value" data-count-to="99.98" data-decimals="2">0</span><span class="readout-unit">%</span>
         <span class="readout-label">Uptime, trailing 90 days*</span>
@@ -59,77 +193,146 @@
         <span class="readout-label">P99 API latency*</span>
       </div>
       <div class="readout-item">
-        <span class="readout-value" data-count-to="6">0</span>
-        <span class="readout-label">Client surfaces from one catalog</span>
-      </div>
-      <div class="readout-item">
         <span class="readout-value" data-count-to="1">0</span><span class="readout-unit">&nbsp;day</span>
         <span class="readout-label">To wire in your own SSO*</span>
       </div>
     </div>
-    <p class="readout-footnote">*Representative figures from reference deployments — every environment gets its own numbers on the demo call.</p>
+    <p class="readout-footnote">*Representative figures from reference deployments — your own environment gets its own numbers once deployed.</p>
   </section>
 
   <!-- ============ TRUST STRIP ============ -->
-  <section class="trust-strip">
-    <p>Built on infrastructure already carrying production catalogs</p>
-    <div class="trust-logos" aria-label="Technology stack">
-      <span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>Meilisearch</span>
-      <span>Authentik&nbsp;/&nbsp;OIDC</span><span>Cloudflare&nbsp;R2</span><span>Prometheus</span><span>Jaeger</span>
+  <section class="trust-strip" aria-label="Technology stack">
+    <p>Built on a proven, production-grade technology stack</p>
+    <div class="trust-logos">
+      <span>Next.js</span><span>Expo</span><span>PostgreSQL</span><span>Prisma</span><span>Meilisearch</span>
+      <span>Authentik&nbsp;/&nbsp;OIDC</span><span>S3-compatible storage</span><span>Prometheus</span><span>Jaeger</span>
     </div>
   </section>
 
-  <!-- ============ FEATURE SPOTLIGHT: CONSOLE ============ -->
-  <section class="spotlight" id="platform">
-    <div class="spotlight-copy">
-      <p class="tag">[console]</p>
-      <h2>One console. Every storefront.</h2>
-      <p class="spotlight-lede">Your catalog team gets a single operations surface for tracks, artists, albums, and playlists — with the permissions, audit trail, and bulk tools an actual label runs on, not a demo CRUD screen.</p>
-      <ul class="checklist">
-        <li>Structured metadata for tracks, artists, albums, and playlists — versioned and API-first</li>
-        <li>Bulk ingestion and moderation queues for catalog teams managing thousands of releases</li>
-        <li>Role-scoped access, so A&R, ops, and support see only what their job requires</li>
-        <li>Every change traceable — who edited what, and when</li>
-      </ul>
+  <!-- ============ SHOWCASE — CHANNEL STRIP (signature) ============ -->
+  <section class="showcase" id="showcase" aria-labelledby="showcase-heading">
+    <div class="showcase-head">
+      <p class="tag">[explore the platform]</p>
+      <h2 id="showcase-heading">Don't evaluate a slide deck. Evaluate the product.</h2>
+      <p class="section-sub">Every surface below is the real, working platform — the storefront your listeners will use, the console your team will run, and the app your brand will ship. Click through it exactly as your team or customers would.</p>
     </div>
-    <div class="spotlight-visual" aria-hidden="true">
-      <div class="mock-console">
-        <div class="mock-console-bar">
-          <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
-          <span class="mock-console-title">admin.yourbrand.com</span>
-        </div>
-        <div class="mock-console-body">
-          <div class="mock-sidebar">
-            <div class="mock-side-item mock-side-active">Catalog</div>
-            <div class="mock-side-item">Artists</div>
-            <div class="mock-side-item">Playlists</div>
-            <div class="mock-side-item">Uploads</div>
-            <div class="mock-side-item">Analytics</div>
-            <div class="mock-side-item">Users</div>
-          </div>
-          <div class="mock-table">
-            <div class="mock-row mock-row-head"><span>Track</span><span>Artist</span><span>Status</span></div>
-            <div class="mock-row"><span>Moke Prane Mari Gel</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
-            <div class="mock-row"><span>Signal &amp; Noise</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
-            <div class="mock-row"><span>Late Shift</span><span>—</span><span class="mock-pill mock-pill-review">In review</span></div>
-            <div class="mock-row"><span>Low Orbit</span><span>—</span><span class="mock-pill mock-pill-live">Live</span></div>
-          </div>
-        </div>
+
+    <div class="channel-strip" role="tablist" aria-label="Platform surfaces">
+      <button class="channel" data-channel="web" role="tab" aria-selected="true" id="tab-web" aria-controls="channel-viewport">
+        <span class="channel-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="channel-label">
+          <span class="channel-id">01</span>
+          <span class="channel-name">Storefront</span>
+          <span class="channel-tag">Customer-facing web app</span>
+        </span>
+      </button>
+      <button class="channel" data-channel="admin" role="tab" aria-selected="false" id="tab-admin" aria-controls="channel-viewport">
+        <span class="channel-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="channel-label">
+          <span class="channel-id">02</span>
+          <span class="channel-name">Admin console</span>
+          <span class="channel-tag">Run by your team</span>
+        </span>
+      </button>
+      <button class="channel" data-channel="native" role="tab" aria-selected="false" id="tab-native" aria-controls="channel-viewport">
+        <span class="channel-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="channel-label">
+          <span class="channel-id">03</span>
+          <span class="channel-name">Native app</span>
+          <span class="channel-tag">iOS &amp; Android, your brand</span>
+        </span>
+      </button>
+      <button class="channel" data-channel="analytics" role="tab" aria-selected="false" id="tab-analytics" aria-controls="channel-viewport">
+        <span class="channel-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="channel-label">
+          <span class="channel-id">04</span>
+          <span class="channel-name">Analytics</span>
+          <span class="channel-tag">Reporting for your business</span>
+        </span>
+      </button>
+    </div>
+
+    <div class="channel-rack">
+      <div class="rack-plate">
+        <span class="rack-plate-dot" aria-hidden="true"></span>
+        <span id="channelPlateUrl">yourbrand.com</span>
+        <a id="channelOpenFull" href="showcase/web/index.html" target="_blank" rel="noopener" class="rack-plate-open">Open full screen ↗</a>
       </div>
+      <div class="channel-viewport" id="channelViewport" data-frame="browser">
+        <iframe id="channelFrame" src="showcase/web/index.html" title="Rassik platform live showcase" loading="lazy"></iframe>
+      </div>
+      <p class="channel-desc" id="channelDesc">The customer-facing storefront your listeners will use — home, artists, genres, search, and playback. Ready to carry your brand, your catalog, your domain.</p>
     </div>
   </section>
 
   <div class="waveform-divider" data-annotation="CATALOG → SEARCH INDEX → STOREFRONT, PROPAGATES IN SECONDS"></div>
 
+  <!-- ============ ARCHITECTURE ============ -->
+  <section class="architecture" id="architecture" aria-labelledby="architecture-heading">
+    <div class="architecture-head">
+      <p class="tag">[your infrastructure]</p>
+      <h2 id="architecture-heading">Deployed inside your infrastructure. Not ours.</h2>
+      <p class="section-sub">We don't host your platform on our servers. We deploy and configure it inside the environment you already trust — your cloud account, your VPC, or your own data center. This is the exact architecture your engineering team will inherit — pan, zoom, and click through every component.</p>
+    </div>
+    <div class="rack-plate rack-plate-arch">
+      <span class="rack-plate-dot" aria-hidden="true"></span>
+      <span>architecture.yourbrand.com</span>
+      <a href="architecture/index.html" target="_blank" rel="noopener" class="rack-plate-open">Open full screen ↗</a>
+    </div>
+    <div class="architecture-frame">
+      <iframe src="architecture/index.html" title="Rassik architecture portal" loading="lazy"></iframe>
+    </div>
+    <p class="diagram-footnote">Runs behind Traefik with enforced HTTPS, security headers, and per-route rate limits — deployed via Docker Compose inside infrastructure your business already controls.</p>
+  </section>
+
+  <!-- ============ CUSTOMIZATION ============ -->
+  <section class="customization" id="customization" aria-labelledby="customization-heading">
+    <p class="tag">[customization]</p>
+    <h2 id="customization-heading">Not a template. A platform shaped around how you actually operate.</h2>
+    <p class="section-sub">Every deployment starts from the same solid foundation, then gets configured to your catalog, your workflows, and your brand.</p>
+    <div class="grid custom-grid">
+      <article class="card">
+        <p class="card-tag">[branding]</p>
+        <h3>Branding &amp; design</h3>
+        <p>Your logo, colors, typography, and domain — every surface carries your identity, not ours.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[catalog]</p>
+        <h3>Catalog &amp; licensing rules</h3>
+        <p>Territory restrictions, release windows, and licensing tiers — configured to match how your content is actually cleared.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[monetization]</p>
+        <h3>Subscription &amp; monetization</h3>
+        <p>Free tiers, paid subscriptions, ads, or a hybrid model — priced and packaged your way, not a fixed plan.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[integrations]</p>
+        <h3>Your existing tools</h3>
+        <p>Connect the payment gateway, CRM, email platform, or analytics stack you already run — the platform fits into your stack, not the other way round.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[access]</p>
+        <h3>Roles &amp; permissions</h3>
+        <p>Define exactly who on your team can publish, moderate, or administer — scoped to your org chart, not a generic admin role.</p>
+      </article>
+      <article class="card">
+        <p class="card-tag">[locale]</p>
+        <h3>Languages &amp; localization</h3>
+        <p>Ship in the languages your audience actually speaks, with full locale support built in from day one.</p>
+      </article>
+    </div>
+  </section>
+
   <!-- ============ FEATURE GRID ============ -->
-  <section class="feature-grid">
-    <h2>Everything a modern catalog needs. Already wired together.</h2>
-    <p class="section-sub">Six systems that normally take six vendor contracts to assemble — shipped as one platform.</p>
+  <section class="feature-grid" aria-labelledby="features-heading">
+    <p class="tag">[platform]</p>
+    <h2 id="features-heading">Six systems that normally take six vendor contracts. Already wired together.</h2>
     <div class="grid">
       <article class="card">
         <p class="card-tag">[catalog]</p>
         <h3>Structured catalog, not a spreadsheet</h3>
-        <p>Tracks, artists, albums, and playlists as first-class, typed entities — with a shared API client so web, admin, and mobile never drift out of sync.</p>
+        <p>Tracks, artists, albums, and playlists as first-class, typed entities — with a shared API client so web, admin, and native never drift out of sync.</p>
       </article>
       <article class="card">
         <p class="card-tag">[search]</p>
@@ -139,125 +342,230 @@
       <article class="card">
         <p class="card-tag">[auth]</p>
         <h3>Bring your own identity</h3>
-        <p>Authentik-based SSO over OIDC. Point it at your existing IdP, enforce it across web, admin, and mobile, and rotate tokens without touching client code.</p>
+        <p>Authentik-based SSO over OIDC. Point it at your existing identity provider, enforce it across web, admin, and native, and rotate tokens without touching client code.</p>
       </article>
       <article class="card">
         <p class="card-tag">[storage]</p>
-        <h3>Global media delivery, no egress surprises</h3>
-        <p>Audio and artwork served from Cloudflare R2 — presigned, cache-friendly, and priced without the egress bill that comes with the usual object stores.</p>
+        <h3>Your media, in your storage — not ours</h3>
+        <p>Audio and artwork served from an S3-compatible object store in your own cloud account — presigned, cache-friendly, and fully under your control.</p>
       </article>
       <article class="card">
         <p class="card-tag">[mobile]</p>
-        <h3>Native apps from day one</h3>
-        <p>iOS, Android, and web from a single Expo codebase — same catalog, same auth, same release cadence as the rest of the platform.</p>
+        <h3>A dedicated app for your brand</h3>
+        <p>iOS and Android from a single Expo codebase, wired to the same catalog and accounts as your web platform — shipped under your name on both app stores.</p>
       </article>
       <article class="card">
         <p class="card-tag">[observe]</p>
         <h3>See problems before your customers report them</h3>
-        <p>Prometheus metrics and Jaeger traces wired into every service, so a slow endpoint shows up on a dashboard, not in a support ticket.</p>
+        <p>Prometheus metrics and Jaeger traces wired into every service in your deployment, so a slow endpoint shows up on a dashboard, not in a support ticket.</p>
       </article>
     </div>
   </section>
 
-  <!-- ============ ARCHITECTURE ============ -->
-  <section class="architecture" id="architecture">
-    <h2>The stack, laid bare.</h2>
-    <p class="section-sub">No black boxes. Every client talks to one API; every dependency is a named, swappable service.</p>
-    <div class="diagram" role="img" aria-label="Architecture diagram: Web, Admin, and Native clients connect to the Rassik API, which connects to PostgreSQL, Meilisearch, and Cloudflare R2, and exports metrics to Prometheus and Jaeger.">
-      <div class="diagram-row diagram-clients">
-        <div class="diagram-node">Web<span>Next.js</span></div>
-        <div class="diagram-node">Admin<span>Next.js</span></div>
-        <div class="diagram-node">Native<span>Expo · iOS/Android</span></div>
-      </div>
-      <div class="diagram-connector" aria-hidden="true"></div>
-      <div class="diagram-row">
-        <div class="diagram-node diagram-node-core">Rassik API<span>Express · REST · Auth middleware</span></div>
-      </div>
-      <div class="diagram-connector diagram-connector-wide" aria-hidden="true"></div>
-      <div class="diagram-row diagram-infra">
-        <div class="diagram-node diagram-node-infra">PostgreSQL<span>via Prisma</span></div>
-        <div class="diagram-node diagram-node-infra">Meilisearch<span>catalog search</span></div>
-        <div class="diagram-node diagram-node-infra">Cloudflare R2<span>media storage</span></div>
-        <div class="diagram-node diagram-node-infra">Prometheus + Jaeger<span>metrics &amp; traces</span></div>
-      </div>
-    </div>
-    <p class="diagram-footnote">Sits behind Traefik with enforced HTTPS, security headers, and per-route rate limits — deployable via Docker Compose on infrastructure you already run, or ours.</p>
-  </section>
-
   <!-- ============ SECURITY ============ -->
-  <section class="security" id="security">
+  <section class="security" id="security" aria-labelledby="security-heading">
     <div class="security-inner">
       <p class="tag">[security]</p>
-      <h2>Security your compliance team won't flag.</h2>
-      <p class="section-sub security-sub">Nothing exotic — the controls a technical buyer actually checks for, applied consistently across every surface.</p>
+      <h2 id="security-heading">Security your compliance team won't flag.</h2>
+      <p class="section-sub security-sub">Nothing exotic — the controls a technical buyer actually checks for, applied consistently across every surface, inside infrastructure you control.</p>
       <div class="security-grid">
-        <div class="security-item">
-          <p class="mono-tag">SSO / OIDC</p>
+        <article class="security-item">
+          <h3 class="mono-tag">SSO / OIDC</h3>
           <p>Authentik-backed single sign-on. Connect your existing identity provider once, enforce it everywhere.</p>
-        </div>
-        <div class="security-item">
-          <p class="mono-tag">SCOPED TOKENS</p>
+        </article>
+        <article class="security-item">
+          <h3 class="mono-tag">Scoped tokens</h3>
           <p>Short-lived, audience-scoped JWTs with rotation — no long-lived credentials sitting in a client.</p>
-        </div>
-        <div class="security-item">
-          <p class="mono-tag">RATE LIMITS</p>
+        </article>
+        <article class="security-item">
+          <h3 class="mono-tag">Rate limits</h3>
           <p>Per-route limits at the edge, with a circuit breaker that trips before a slow dependency takes down the API.</p>
-        </div>
-        <div class="security-item">
-          <p class="mono-tag">AUDIT TRAIL</p>
+        </article>
+        <article class="security-item">
+          <h3 class="mono-tag">Audit trail</h3>
           <p>Catalog and user changes are attributable — who did what, and when, on every mutation.</p>
-        </div>
-        <div class="security-item">
-          <p class="mono-tag">TLS EVERYWHERE</p>
+        </article>
+        <article class="security-item">
+          <h3 class="mono-tag">TLS everywhere</h3>
           <p>HTTPS enforced end to end, with strict transport security and a locked-down content security policy by default.</p>
-        </div>
-        <div class="security-item">
-          <p class="mono-tag">DATA RESIDENCY</p>
-          <p>Self-host on your infrastructure, or run in a dedicated instance we operate — your data doesn't share a database with anyone else's.</p>
-        </div>
+        </article>
+        <article class="security-item">
+          <h3 class="mono-tag">Data residency</h3>
+          <p>Deployed entirely inside your infrastructure — your cloud account, your VPC, or your own data center. Your data never touches a server we operate.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ============ DEPLOYMENT ============ -->
-  <section class="deploy" id="deploy">
-    <h2>Run it your way.</h2>
-    <p class="section-sub">Same platform, two operating models. Switch later without a rebuild.</p>
-    <div class="deploy-cards">
-      <article class="deploy-card">
-        <p class="tag">[self-hosted]</p>
-        <h3>Your infrastructure</h3>
-        <p>Docker Compose behind Traefik, on your cloud or your racks. Your data never leaves infrastructure you control — full source access, your ops team on call.</p>
-        <ul>
-          <li>Deploy behind your own VPC or data center</li>
-          <li>Bring your own Postgres, object storage, and observability stack</li>
-          <li>You own upgrades, on your schedule</li>
-        </ul>
+  <section class="deploy" id="deploy" aria-labelledby="deploy-heading">
+    <p class="tag">[deployment]</p>
+    <h2 id="deploy-heading">Deploys wherever your business already runs.</h2>
+    <p class="section-sub">No hosting lock-in, no infrastructure we control. Choose the environment — we configure the platform to run inside it.</p>
+
+    <div class="grid env-grid">
+      <article class="card">
+        <p class="card-tag">[cloud]</p>
+        <h3>Your cloud account</h3>
+        <p>Deployed inside the AWS, GCP, or Azure account you already manage and budget for — no new vendor relationship to set up.</p>
       </article>
-      <article class="deploy-card deploy-card-featured">
-        <p class="tag">[managed]</p>
-        <h3>We operate, you brand</h3>
-        <p>A dedicated instance we run — provisioned, patched, and monitored — with your domain, your identity, your storefront on top.</p>
-        <ul>
-          <li>Dedicated database and storage per client, never shared</li>
-          <li>We handle upgrades, backups, and on-call</li>
-          <li>Your team keeps full admin control of the catalog and users</li>
-        </ul>
+      <article class="card">
+        <p class="card-tag">[vpc]</p>
+        <h3>Your private network</h3>
+        <p>Deployed inside a VPC you control, isolated from the public internet by default, reachable only through the paths you allow.</p>
       </article>
+      <article class="card">
+        <p class="card-tag">[on-premises]</p>
+        <h3>Your own data center</h3>
+        <p>Deployed on infrastructure inside your own facilities, for businesses whose data can't move off-site at all.</p>
+      </article>
+    </div>
+
+    <div class="process">
+      <h3 class="process-heading">How a deployment actually happens</h3>
+      <ol class="process-list">
+        <li class="process-step">
+          <span class="process-num">1</span>
+          <div>
+            <h4>Environment review</h4>
+            <p>We assess your cloud, VPC, or on-premises setup and plan the deployment around it.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="process-num">2</span>
+          <div>
+            <h4>Deploy &amp; configure</h4>
+            <p>The platform goes live inside your environment, wired to your domain, storage, and identity provider.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="process-num">3</span>
+          <div>
+            <h4>Customize</h4>
+            <p>Branding, catalog rules, monetization, and integrations configured around your business.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="process-num">4</span>
+          <div>
+            <h4>Handover &amp; support</h4>
+            <p>Your team gets full admin access and documentation, plus direct support — no ticket queue.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ============ CTA ============ -->
-  <section class="cta" id="contact">
+  <!-- ============ ABOUT THE CREATOR ============ -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="about-inner">
+      <div class="about-photo-col">
+        <div class="about-photo" aria-hidden="true">
+          <span class="about-photo-initials">SR</span>
+        </div>
+        <div class="about-signal" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </div>
+      <div class="about-copy">
+        <p class="tag">[direct contact]</p>
+        <h2 id="about-heading">No sales team. You talk directly to the person who builds it.</h2>
+        <p class="about-name">Smruti Ranjan Mohanta</p>
+        <p class="about-role">Fullstack engineer · LLM application development</p>
+        <p class="about-bio">
+          You won't be passed to a sales team or a support queue. You talk directly to the engineer who
+          builds and sets up your platform — from your first question to the day it goes live, and
+          after. Questions get answered fast, and decisions get made without waiting on anyone else.
+        </p>
+        <p class="about-bio">
+          That comes from more than 10 years building real software for real businesses — web apps,
+          mobile apps, IoT products, and now AI tools. The same care goes into every Rassik deployment:
+          built to run well inside your infrastructure, and set up the way your business actually needs
+          it.
+        </p>
+        <div class="about-stats">
+          <div class="about-stat">
+            <span class="about-stat-value">10+</span>
+            <span class="about-stat-label">Years building software for businesses</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-value">1</span>
+            <span class="about-stat-label">Person you talk to, start to finish</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-value">5</span>
+            <span class="about-stat-label">Types of software built: web, mobile, IoT, 3D, AI</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-value">Weeks</span>
+            <span class="about-stat-label">Time to launch, not months</span>
+          </div>
+        </div>
+        <div class="about-links">
+          <a href="tel:+917204995711" class="btn btn-primary btn-sm">Call +91 72049 95711</a>
+          <a href="https://wa.me/917204995711?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20the%20Rassik%20platform." target="_blank" rel="noopener" class="btn btn-ghost btn-sm">WhatsApp</a>
+          <a href="mailto:er.ssrm@gmail.com" class="btn btn-ghost btn-sm">er.ssrm@gmail.com</a>
+          <a href="https://www.linkedin.com/in/erssrm" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq" aria-labelledby="faq-heading">
+    <p class="tag">[faq]</p>
+    <h2 id="faq-heading">Questions, answered directly.</h2>
+    <p class="section-sub">The things every music business asks before committing to a platform.</p>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary><h3>Do you host the platform for us?</h3></summary>
+        <p>No. Rassik is deployed and configured entirely inside your own infrastructure — your cloud account, your VPC, or your on-premises servers. You retain full ownership and control of your data and environment at all times.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>Can the platform be customized to our business?</h3></summary>
+        <p>Yes. Branding, catalog and licensing rules, subscription models, integrations, languages, and user roles are all configured around how your business actually operates — it is not a fixed template.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>Do we need our own engineering team to run it?</h3></summary>
+        <p>No. The admin console is built for non-technical catalog and operations staff. Your engineering team only needs to get involved if you want to extend the platform further.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>Is there a sales team we'll be routed through?</h3></summary>
+        <p>No. You speak directly with the engineer building and deploying the platform — by call, WhatsApp, or email — from your first question through go-live and beyond.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>What technology is the platform built on?</h3></summary>
+        <p>A modern, production-proven stack — Next.js, PostgreSQL, Prisma, Meilisearch, Authentik/OIDC, and Expo for native apps — deployed behind Traefik with enforced HTTPS and rate limiting.</p>
+      </details>
+      <details class="faq-item">
+        <summary><h3>How long does deployment take?</h3></summary>
+        <p>It depends on your environment and customization scope. Most deployments go from environment review to a fully configured, branded platform in a matter of weeks, not months. Get in touch for a timeline specific to your setup.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ CTA — DIRECT CONTACT ============ -->
+  <section class="cta" id="contact" aria-labelledby="cta-heading">
     <div class="cta-waveform" aria-hidden="true"></div>
     <div class="cta-content">
-      <h2>Your brand on the marquee.<br>Our plumbing behind the wall.</h2>
-      <p>Tell us what you're trying to launch — we'll show you the console, the API, and a realistic timeline on a 30-minute call.</p>
-      <form class="cta-form" id="ctaForm">
-        <input type="email" name="email" placeholder="you@company.com" aria-label="Work email" required />
-        <button type="submit" class="btn btn-primary btn-lg">Book a demo</button>
-      </form>
-      <p class="cta-footnote" id="ctaFootnote">No sales deck required — bring your catalog questions.</p>
+      <p class="tag">[get in touch]</p>
+      <h2 id="cta-heading">Let's talk about your platform.</h2>
+      <p>No forms, no sales queue — reach out directly and we'll walk through your requirements on a call.</p>
+      <div class="contact-tiles">
+        <a class="contact-tile" href="https://wa.me/917204995711?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20the%20Rassik%20platform." target="_blank" rel="noopener">
+          <span class="contact-tile-label">WhatsApp</span>
+          <span class="contact-tile-value">+91 72049 95711</span>
+        </a>
+        <a class="contact-tile" href="tel:+917204995711">
+          <span class="contact-tile-label">Call</span>
+          <span class="contact-tile-value">+91 72049 95711</span>
+        </a>
+        <a class="contact-tile" href="mailto:er.ssrm@gmail.com">
+          <span class="contact-tile-label">Email</span>
+          <span class="contact-tile-value">er.ssrm@gmail.com</span>
+        </a>
+      </div>
+      <p class="cta-footnote">Every inquiry reaches the person who builds and deploys the platform — directly.</p>
     </div>
   </section>
 
@@ -266,29 +574,43 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <p class="wordmark">RASSIK</p>
-      <p class="footer-tagline">Streaming infrastructure, white-labeled.</p>
+      <a class="wordmark" href="#top">
+        <img src="assets/logo/mark.png" alt="" class="wordmark-mark" width="26" height="26" />
+        <span>RASSIK</span>
+      </a>
+      <p class="footer-tagline">White-label music streaming platform, deployed in your infrastructure.</p>
+      <p class="footer-contact">
+        <a href="tel:+917204995711">+91 72049 95711</a> ·
+        <a href="mailto:er.ssrm@gmail.com">er.ssrm@gmail.com</a>
+      </p>
     </div>
     <div class="footer-cols">
       <div class="footer-col">
-        <p class="footer-col-title">Product</p>
-        <a href="#platform">Platform</a>
+        <p class="footer-col-title">Platform</p>
+        <a href="#showcase">Showcase</a>
         <a href="#architecture">Architecture</a>
+        <a href="#customization">Customization</a>
         <a href="#security">Security</a>
         <a href="#deploy">Deployment</a>
       </div>
       <div class="footer-col">
         <p class="footer-col-title">Company</p>
-        <a href="#contact">Book a demo</a>
-        <a href="#contact">Contact sales</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="tel:+917204995711">Call</a>
+        <a href="https://wa.me/917204995711" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <p>© <span id="year"></span> Rassik. All rights reserved.</p>
-    <p class="mono-tag footer-mono">rassik / streaming-infra / white-label</p>
+    <p class="mono-tag footer-mono">rassik / white-label / your-infrastructure</p>
   </div>
 </footer>
+
+<a class="whatsapp-float" href="https://wa.me/917204995711?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20the%20Rassik%20platform." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.37 4 15c0 2.29.64 4.43 1.75 6.26L4 29l7.94-1.68A11.9 11.9 0 0 0 16.01 27C22.64 27 28 21.63 28 15S22.64 3 16.01 3Zm0 21.7c-1.94 0-3.75-.54-5.3-1.48l-.38-.22-4.7 1 1-4.58-.25-.4A9.6 9.6 0 0 1 6.3 15c0-5.35 4.35-9.7 9.71-9.7 5.35 0 9.7 4.35 9.7 9.7 0 5.36-4.35 9.7-9.7 9.7Zm5.32-7.27c-.29-.15-1.72-.85-1.99-.94-.27-.1-.46-.15-.66.14-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.29-.15-1.23-.45-2.34-1.44-.86-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.2.05-.37-.02-.51-.08-.15-.66-1.6-.91-2.18-.24-.58-.48-.5-.66-.5h-.56c-.19 0-.5.07-.77.36-.26.29-1 .98-1 2.39s1.03 2.77 1.17 2.96c.15.19 2.02 3.08 4.9 4.32.68.3 1.22.47 1.63.6.68.22 1.31.19 1.8.11.55-.08 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.13-.26-.2-.55-.34Z"/></svg>
+</a>
 
 <script src="script.js"></script>
 </body>

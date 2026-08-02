@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rasik Admin | Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="font-sans theme-transition">
+<div class="browser-frame">
+<div class="browser-titlebar">
+<div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+<div class="browser-url"><span class="material-symbols-outlined text-[12px]">lock</span>localhost:3001/dashboard</div>
+</div>
+<div class="browser-viewport">
+<div class="flex min-h-full bg-surface">
+
+<!-- Sidebar -->
+<aside class="hidden md:flex w-64 flex-col bg-surface p-6 shrink-0">
+<div class="flex items-center gap-2.5 mb-8 px-2">
+<img src="https://api.dicebear.com/7.x/shapes/svg?seed=rasik&backgroundColor=transparent" class="w-8 h-8 rounded-lg" alt="Rasik"/>
+<span class="text-title-md font-extrabold tracking-tight text-on-surface">Rasik Admin</span>
+</div>
+<nav class="flex-1 space-y-1">
+<a href="dashboard.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>Dashboard</a>
+<a href="artists.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">mic</span>Artists</a>
+<a href="albums.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">album</span>Albums</a>
+<a href="tracks.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">music_note</span>Tracks</a>
+<a href="playlists.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">queue_music</span>Playlists</a>
+<a href="genres.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">sell</span>Genres</a>
+<a href="seo.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">search</span>SEO</a>
+<a href="users.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold text-secondary hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">group</span>Users</a>
+</nav>
+<a href="index.html" class="flex items-center gap-2 px-4 py-2 text-[11px] font-bold text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>Design Gallery</a>
+</aside>
+
+<!-- Content -->
+<div class="flex-1 flex flex-col min-w-0 bg-surface-container/30">
+<header class="sticky top-0 z-30 flex items-center justify-between gap-6 px-8 py-4 bg-surface/80 backdrop-blur-xl shadow-elevation-1">
+<div>
+<h1 class="text-lg font-bold text-on-surface leading-tight">Admin Dashboard</h1>
+<p class="text-xs text-secondary mt-0.5">Welcome back, admin!</p>
+</div>
+<div class="flex items-center gap-5">
+<div class="flex items-center gap-1.5">
+<button onclick="window.RasikTheme.set(window.RasikTheme.resolve(window.RasikTheme.get())==='dark'?'light':'dark')" class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span></button>
+<button class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button>
+<button class="p-2 rounded-lg text-secondary hover:text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">apps</span></button>
+</div>
+<div class="h-8 w-px bg-primary/20"></div>
+<div class="flex items-center gap-3">
+<span class="text-right hidden sm:block">
+<p class="text-xs font-bold text-on-surface leading-tight">admin</p>
+<p class="text-[10px] text-secondary">Super Admin</p>
+</span>
+<div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary text-sm font-bold">A</div>
+</div>
+</div>
+</header>
+
+<main class="flex-1 p-8 space-y-6 max-w-[1280px] w-full mx-auto">
+
+<!-- Stat tiles -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-primary/10 transition-all hover:shadow-elevation-2 hover:scale-[1.01]">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-primary/20 text-primary"><span class="material-symbols-outlined text-[22px]">group</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">22</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Total Users</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-primary/10 transition-all hover:shadow-elevation-2 hover:scale-[1.01]">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-primary/20 text-primary"><span class="material-symbols-outlined text-[22px]">music_note</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">37</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Total Tracks</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-tertiary/10 transition-all hover:shadow-elevation-2 hover:scale-[1.01]">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-tertiary/20 text-tertiary"><span class="material-symbols-outlined text-[22px]">mic</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">10</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Total Artists</p></div>
+</div>
+<div class="rounded-2xl p-5 flex items-center gap-4 bg-tertiary/10 transition-all hover:shadow-elevation-2 hover:scale-[1.01]">
+<div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-tertiary/20 text-tertiary"><span class="material-symbols-outlined text-[22px]">queue_music</span></div>
+<div><p class="font-mono text-xl font-bold text-on-surface leading-tight">0</p><p class="text-[11px] font-semibold uppercase tracking-wider text-secondary mt-0.5">Total Playlists</p></div>
+</div>
+</div>
+
+<!-- Weekly activity + top tracks -->
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+<div class="lg:col-span-3 rounded-2xl bg-surface-container-lowest shadow-elevation-1 p-6">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h2 class="text-title-md font-bold text-on-surface">Weekly Activity</h2>
+<p class="text-xs text-secondary mt-0.5">Plays across the catalogue, last 7 days</p>
+</div>
+<span class="status-led status-led--live"><span class="led-dot"></span>+4.2%</span>
+</div>
+<div class="flex items-end gap-3 h-36">
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:42%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:58%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:38%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:71%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:64%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary" style="height:94%"></div></div>
+<div class="flex-1 h-full flex items-end"><div class="w-full rounded-t-lg bg-primary/25 hover:bg-primary/40 transition-colors" style="height:80%"></div></div>
+</div>
+<div class="flex gap-3 mt-2">
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Mon</span>
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Tue</span>
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Wed</span>
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Thu</span>
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Fri</span>
+<span class="flex-1 text-center text-[10px] font-mono font-bold text-primary uppercase">Sat</span>
+<span class="flex-1 text-center text-[10px] font-mono text-secondary uppercase">Sun</span>
+</div>
+</div>
+
+<div class="lg:col-span-2 rounded-2xl bg-surface-container-lowest shadow-elevation-1 p-6">
+<h2 class="text-title-md font-bold text-on-surface mb-1">Top Tracks</h2>
+<p class="text-xs text-secondary mb-3">By plays, this week</p>
+<div class="divide-y divide-surface-container/60">
+<div class="flex items-center gap-3 py-2.5">
+<span class="font-mono text-[11px] text-secondary w-4">01</span>
+<img src="https://picsum.photos/seed/rasiktrack1/64/64" class="w-9 h-9 rounded-lg object-cover" alt=""/>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold text-on-surface truncate">Daryl Ziemann Updated</p><p class="text-[11px] text-secondary truncate">Ritika Singh</p></div>
+<span class="font-mono text-xs font-bold text-on-surface">1.2k</span>
+</div>
+<div class="flex items-center gap-3 py-2.5">
+<span class="font-mono text-[11px] text-secondary w-4">02</span>
+<img src="https://picsum.photos/seed/rasiktrack2/64/64" class="w-9 h-9 rounded-lg object-cover" alt=""/>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold text-on-surface truncate">Alejandro Reynolds</p><p class="text-[11px] text-secondary truncate">Ritika Singh</p></div>
+<span class="font-mono text-xs font-bold text-on-surface">980</span>
+</div>
+<div class="flex items-center gap-3 py-2.5">
+<span class="font-mono text-[11px] text-secondary w-4">03</span>
+<img src="https://picsum.photos/seed/rasiktrack3/64/64" class="w-9 h-9 rounded-lg object-cover" alt=""/>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold text-on-surface truncate">Delta</p><p class="text-[11px] text-secondary truncate">Bomi Daroot</p></div>
+<span class="font-mono text-xs font-bold text-on-surface">742</span>
+</div>
+<div class="flex items-center gap-3 py-2.5">
+<span class="font-mono text-[11px] text-secondary w-4">04</span>
+<img src="https://picsum.photos/seed/rasiktrack4/64/64" class="w-9 h-9 rounded-lg object-cover" alt=""/>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold text-on-surface truncate">Fagg</p><p class="text-[11px] text-secondary truncate">Bomi Daroot</p></div>
+<span class="font-mono text-xs font-bold text-on-surface">611</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Quick actions -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-elevation-1 p-6">
+<h2 class="text-title-md font-bold text-on-surface mb-4">Quick Actions</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<a href="users.html" class="group rounded-2xl bg-surface-container/60 p-5 hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-3"><span class="material-symbols-outlined text-[20px]">group</span></div>
+<h3 class="text-sm font-bold text-on-surface">Manage Users</h3>
+<p class="text-xs text-secondary mt-1">View and manage user accounts</p>
+</a>
+<a href="artists.html" class="group rounded-2xl bg-surface-container/60 p-5 hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center mb-3"><span class="material-symbols-outlined text-[20px]">mic</span></div>
+<h3 class="text-sm font-bold text-on-surface">Manage Artists</h3>
+<p class="text-xs text-secondary mt-1">View and manage artist profiles</p>
+</a>
+<a href="tracks.html" class="group rounded-2xl bg-surface-container/60 p-5 hover:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-3"><span class="material-symbols-outlined text-[20px]">music_note</span></div>
+<h3 class="text-sm font-bold text-on-surface">Manage Tracks</h3>
+<p class="text-xs text-secondary mt-1">View and manage music tracks</p>
+</a>
+</div>
+</div>
+
+</main>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

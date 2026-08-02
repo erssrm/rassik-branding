@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Search</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<h1 class="text-lg font-extrabold tracking-tight">Search</h1>
+<button class="w-9 h-9 rounded-full bg-ink-raised flex items-center justify-center border border-teal-glow/10 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-mist text-[19px]">mic</span>
+</button>
+</header>
+
+<main class="pt-20 pb-32 px-4 no-scrollbar">
+
+<div class="relative mb-6">
+<input type="text" placeholder="Artists, songs, podcasts" class="w-full bg-ink-raised border border-teal-glow/10 rounded-full py-3 pl-11 pr-4 text-[13px] text-ink-text placeholder:text-mist-dim outline-none focus:border-teal-glow/40 transition-colors"/>
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-mist text-[20px]">search</span>
+</div>
+
+<section class="mb-8">
+<h2 class="text-[13px] font-bold text-ink-text/80 mb-3 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-amber-glow text-[16px]">local_fire_department</span> Trending Searches
+</h2>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-full bg-ink-raised border border-teal-glow/10 text-[12px] font-semibold text-teal-glow">Sitaare</span>
+<span class="px-3 py-1.5 rounded-full bg-ink-raised border border-teal-glow/10 text-[12px] font-semibold text-teal-glow">Arijit Singh</span>
+<span class="px-3 py-1.5 rounded-full bg-ink-raised border border-teal-glow/10 text-[12px] font-semibold text-teal-glow">Border 2</span>
+<span class="px-3 py-1.5 rounded-full bg-ink-raised border border-teal-glow/10 text-[12px] font-semibold text-teal-glow">Lofi Hindi</span>
+<span class="px-3 py-1.5 rounded-full bg-ink-raised border border-teal-glow/10 text-[12px] font-semibold text-teal-glow">Retro 90s</span>
+</div>
+</section>
+
+<section class="mb-8">
+<h2 class="text-[13px] font-bold text-ink-text/80 mb-3">Browse All Moods</h2>
+<div class="grid grid-cols-2 gap-3">
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-[#00875f] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-white text-[12px] font-extrabold relative z-10">Devotional</h3></a>
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-[#1e4fd6] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-white text-[12px] font-extrabold relative z-10">Bollywood</h3></a>
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-amber-deep p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-ink text-[12px] font-extrabold relative z-10">Retro</h3></a>
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-[#c23b2f] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-white text-[12px] font-extrabold relative z-10">Global</h3></a>
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-[#6a3fc2] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-white text-[12px] font-extrabold relative z-10">Chill</h3></a>
+<a href="mood.html" class="relative h-20 rounded-2xl overflow-hidden bg-[#0f766e] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform"><h3 class="text-white text-[12px] font-extrabold relative z-10">Workout</h3></a>
+</div>
+</section>
+
+<section>
+<div class="flex items-center justify-between mb-3">
+<h2 class="text-[13px] font-bold text-ink-text/80">Recent Searches</h2>
+<button class="text-[11px] font-bold text-teal-glow">Clear</button>
+</div>
+<div class="space-y-1">
+<a href="now-playing.html" class="flex items-center gap-3 py-2.5 active:bg-ink-raised rounded-xl px-1 transition-colors">
+<div class="w-11 h-11 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/agartumsaathho/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold truncate">Agar Tum Saath Ho</p><p class="text-[11px] text-mist truncate">Song &middot; Arijit Singh</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">close</span>
+</a>
+<a href="artist-details.html" class="flex items-center gap-3 py-2.5 active:bg-ink-raised rounded-xl px-1 transition-colors">
+<div class="w-11 h-11 rounded-full overflow-hidden shrink-0"><img src="https://picsum.photos/seed/shreyaghoshal/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold truncate">Shreya Ghoshal</p><p class="text-[11px] text-mist truncate">Artist</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">close</span>
+</a>
+<div class="flex items-center gap-3 py-2.5 active:bg-ink-raised rounded-xl px-1 transition-colors">
+<div class="w-11 h-11 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/rajahindustani/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><p class="text-[13px] font-semibold truncate">Raja Hindustani</p><p class="text-[11px] text-mist truncate">Album &middot; Nadeem-Shravan</p></div>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">close</span>
+</div>
+</div>
+</section>
+
+</main>
+
+<nav class="tab-bar h-24 glass-darker border-t border-teal-glow/10 flex items-start px-1 pt-3 z-50">
+<a href="home.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a href="search.html" class="flex-1 flex flex-col items-center gap-1 text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1">search</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Search</span>
+</a>
+
+<a href="now-playing.html" aria-label="Open player" class="flex-1 flex flex-col items-center justify-center text-mist active:text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1">play_circle</span>
+</a>
+
+<a href="library.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">library_music</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Library</span>
+</a>
+<a href="profile.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+
+</div>
+</div>
+</body>
+</html>

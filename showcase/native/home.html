@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<!-- Header -->
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-teal-glow rounded-full flex items-center justify-center text-ink shadow-glow-teal">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+</div>
+<span class="text-lg font-extrabold tracking-tight">Rassik</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-9 h-9 rounded-full bg-ink-raised flex items-center justify-center border border-teal-glow/10 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-mist text-[19px]">notifications</span>
+</button>
+<button class="w-9 h-9 rounded-full overflow-hidden border border-teal-glow/20 active:scale-90 transition-transform">
+<img src="https://picsum.photos/seed/rassik-user/80/80" class="w-full h-full object-cover" alt="Profile"/>
+</button>
+</div>
+</header>
+
+<!-- Content -->
+<main class="pt-20 pb-28 px-4 no-scrollbar">
+
+<!-- Greeting -->
+<section class="mb-8">
+<p class="text-[10px] font-bold text-amber-glow uppercase tracking-widest mb-1.5 flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 bg-amber-glow rounded-full"></span> Good Evening
+</p>
+<h1 class="text-[26px] leading-tight font-extrabold tracking-tight">Arjun Sharma</h1>
+</section>
+
+<!-- Continue Listening -->
+<section class="mb-9">
+<div class="flex items-center justify-between mb-3.5">
+<h2 class="text-[15px] font-bold text-ink-text/90">Continue Listening</h2>
+</div>
+<div class="flex gap-3 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-1">
+<a href="now-playing.html" class="flex-none w-64 snap-start bg-ink-raised rounded-round-eight border border-teal-glow/10 p-2.5 flex items-center gap-3 active:scale-[0.98] transition-transform">
+<div class="relative w-14 h-14 rounded-lg overflow-hidden shrink-0">
+<img src="https://picsum.photos/seed/tumhiho/200/200" class="w-full h-full object-cover" alt="Tum Hi Ho"/>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="text-[13px] font-bold truncate">Tum Hi Ho</h4>
+<p class="text-[11px] text-mist truncate">Arijit Singh</p>
+<div class="h-[3px] w-full bg-ink-raised-2 rounded-full mt-2 overflow-hidden"><div class="h-full w-2/3 bg-teal-glow"></div></div>
+</div>
+</a>
+<a href="now-playing.html" class="flex-none w-64 snap-start bg-ink-raised rounded-round-eight border border-teal-glow/10 p-2.5 flex items-center gap-3 active:scale-[0.98] transition-transform">
+<div class="relative w-14 h-14 rounded-lg overflow-hidden shrink-0">
+<img src="https://picsum.photos/seed/channamereya/200/200" class="w-full h-full object-cover" alt="Channa Mereya"/>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="text-[13px] font-bold truncate">Channa Mereya</h4>
+<p class="text-[11px] text-mist truncate">Arijit Singh</p>
+<div class="h-[3px] w-full bg-ink-raised-2 rounded-full mt-2 overflow-hidden"><div class="h-full w-1/4 bg-teal-glow"></div></div>
+</div>
+</a>
+</div>
+</section>
+
+<!-- Daily Mix -->
+<section class="mb-9">
+<div class="flex items-center justify-between mb-3.5">
+<h2 class="text-[15px] font-bold text-ink-text/90">Your Daily Mix</h2>
+<a href="daily-mix.html" class="text-[11px] font-bold text-teal-glow">See All</a>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/khat/300/300" class="w-full h-full object-cover" alt="Khat"/>
+<div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></div>
+<span class="absolute bottom-1.5 right-1.5 w-7 h-7 bg-teal-glow rounded-full flex items-center justify-center shadow-glow-teal">
+<svg class="w-3.5 h-3.5 text-ink ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+</span>
+</div>
+<h4 class="text-[12px] font-bold truncate">Khat</h4>
+<p class="text-[10px] text-mist truncate">Navjot Ahuja</p>
+</a>
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/sitaare/300/300" class="w-full h-full object-cover" alt="Sitaare"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Sitaare</h4>
+<p class="text-[10px] text-mist truncate">Arijit Singh</p>
+</a>
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/alakh/300/300" class="w-full h-full object-cover" alt="Alakh Niranjan"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Alakh Niranjan</h4>
+<p class="text-[10px] text-mist truncate">Aditya</p>
+</a>
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/retrohits/300/300" class="w-full h-full object-cover" alt="Retro Hits"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Retro Hits</h4>
+<p class="text-[10px] text-mist truncate">Kishore Kumar</p>
+</a>
+<a href="now-playing.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/gehrahua/300/300" class="w-full h-full object-cover" alt="Gehra Hua"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Gehra Hua</h4>
+<p class="text-[10px] text-mist truncate">Shashwat S.</p>
+</a>
+<a href="daily-mix.html" class="group cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10 flex items-center justify-center bg-ink-raised">
+<span class="material-symbols-outlined text-teal-glow text-2xl">arrow_forward</span>
+</div>
+<h4 class="text-[12px] font-bold text-mist truncate">More Mixes</h4>
+</a>
+</div>
+</section>
+
+<!-- Top Artists -->
+<section class="mb-9">
+<div class="flex items-center justify-between mb-3.5">
+<h2 class="text-[15px] font-bold text-ink-text/90">Top Artists</h2>
+<a href="top-artists.html" class="text-[11px] font-bold text-teal-glow">See All</a>
+</div>
+<div class="flex gap-5 overflow-x-auto no-scrollbar pb-1">
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/arijitsingh/200/200" class="w-full h-full object-cover" alt="Arijit Singh"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Arijit Singh</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/badshah/200/200" class="w-full h-full object-cover" alt="Badshah"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Badshah</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/nehakakkar/200/200" class="w-full h-full object-cover" alt="Neha Kakkar"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Neha Kakkar</h4>
+</a>
+<a href="artist-details.html" class="flex-none w-20 text-center cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-full overflow-hidden ring-2 ring-transparent hover:ring-teal-glow transition-all">
+<img src="https://picsum.photos/seed/shreyaghoshal/200/200" class="w-full h-full object-cover" alt="Shreya Ghoshal"/>
+</div>
+<h4 class="text-[11px] font-bold truncate">Shreya Ghoshal</h4>
+</a>
+</div>
+</section>
+
+<!-- Explore by Mood -->
+<section class="mb-4">
+<div class="flex items-center justify-between mb-3.5">
+<h2 class="text-[15px] font-bold text-ink-text/90">Explore by Mood</h2>
+<a href="search.html" class="text-[11px] font-bold text-teal-glow">See All</a>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<a href="mood.html" class="relative h-24 rounded-2xl overflow-hidden bg-[#00875f] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform">
+<h3 class="text-white text-[13px] font-extrabold relative z-10 leading-tight">Jai Shri<br/>Krishna</h3>
+<img src="https://picsum.photos/seed/krishnamix/200/200" class="absolute -bottom-2 -right-2 w-20 h-20 object-cover rounded-lg rotate-12 shadow-xl opacity-90"/>
+</a>
+<a href="mood.html" class="relative h-24 rounded-2xl overflow-hidden bg-[#1e4fd6] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform">
+<h3 class="text-white text-[13px] font-extrabold relative z-10 leading-tight">Hindi<br/>Superhits</h3>
+<img src="https://picsum.photos/seed/hindihits/200/200" class="absolute -bottom-2 -right-2 w-20 h-20 object-cover rounded-lg rotate-12 shadow-xl opacity-90"/>
+</a>
+<a href="mood.html" class="relative h-24 rounded-2xl overflow-hidden bg-amber-deep p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform">
+<h3 class="text-ink text-[13px] font-extrabold relative z-10 leading-tight">Retro<br/>Vibes</h3>
+<img src="https://picsum.photos/seed/retromix/200/200" class="absolute -bottom-2 -right-2 w-20 h-20 object-cover rounded-lg rotate-12 shadow-xl opacity-90"/>
+</a>
+<a href="mood.html" class="relative h-24 rounded-2xl overflow-hidden bg-[#c23b2f] p-3 flex items-end cursor-pointer active:scale-[0.97] transition-transform">
+<h3 class="text-white text-[13px] font-extrabold relative z-10 leading-tight">Global<br/>Top 50</h3>
+<img src="https://picsum.photos/seed/globalmix/200/200" class="absolute -bottom-2 -right-2 w-20 h-20 object-cover rounded-lg rotate-12 shadow-xl opacity-90"/>
+</a>
+</div>
+</section>
+
+</main>
+
+<!-- Tab Bar — the center slot opens the full player; the vinyl + glow alone reads as "player", no label needed -->
+<nav class="tab-bar h-24 glass-darker border-t border-teal-glow/10 flex items-start px-1 pt-3 z-50">
+<a href="home.html" class="flex-1 flex flex-col items-center gap-1 text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a href="search.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">search</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Search</span>
+</a>
+
+<a href="now-playing.html" aria-label="Open player" class="flex-1 flex flex-col items-center justify-center text-mist active:text-teal-glow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[38px]" style="font-variation-settings: 'FILL' 1">play_circle</span>
+</a>
+
+<a href="library.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">library_music</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Library</span>
+</a>
+<a href="profile.html" class="flex-1 flex flex-col items-center gap-1 text-mist active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">account_circle</span>
+<span class="text-[9px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+
+</div>
+</div>
+</body>
+</html>

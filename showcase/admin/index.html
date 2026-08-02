@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rasik Admin — Design Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+<style>
+  body { background: radial-gradient(circle at 15% 0%, hsl(239 62% 55% / 0.12) 0%, hsl(231 30% 96%) 55%); min-height: 100vh; }
+  .thumb { width: 280px; height: 175px; overflow: hidden; border-radius: 14px; position: relative;
+    box-shadow: 0 16px 32px -12px rgba(20,20,60,.18), 0 0 0 1px rgba(70,70,212,.1); background: #fff; }
+  .thumb iframe { width: 1440px; height: 900px; border: 0; transform: scale(0.19444); transform-origin: top left; pointer-events: none; }
+</style>
+</head>
+<body class="font-sans text-on-surface antialiased">
+
+<header class="max-w-6xl mx-auto px-6 pt-16 pb-10">
+<div class="flex items-center gap-2.5 mb-6">
+<img src="https://api.dicebear.com/7.x/shapes/svg?seed=rasik&backgroundColor=transparent" class="w-8 h-8 rounded-lg" alt="Rasik"/>
+<span class="text-sm font-bold tracking-tight text-secondary">Rasik Admin</span>
+</div>
+<p class="text-[10px] font-bold text-tertiary uppercase tracking-widest mb-2">Design Gallery &middot; app-design/admin-latest</p>
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 max-w-2xl">The Mixing Console</h1>
+<p class="text-[15px] text-secondary max-w-2xl leading-relaxed">A redesign of the real, running <span class="text-primary font-semibold">rasik-admin</span> panel (localhost:3001) — same production tokens and components, pushed toward one consistent system: <span class="text-on-surface font-semibold">rounded-2xl</span> tonal panels everywhere, a single status-LED language across every list, and JetBrains Mono for the numbers operators actually scan.</p>
+<a href="design.md" class="inline-flex items-center gap-1.5 mt-5 text-[12px] font-bold text-primary">
+  Read the full design strategy <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 pb-24">
+<div class="flex flex-wrap gap-8">
+
+<div>
+<div class="thumb ring-2 ring-primary/40"><iframe src="dashboard.html" title="Dashboard"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold text-primary">Dashboard ★</span>
+<a href="dashboard.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="login.html" title="Sign in"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Sign in</span>
+<a href="login.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="artists.html" title="Artist Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Artist Management</span>
+<a href="artists.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="artist-detail.html" title="Artist Profile"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Artist Profile</span>
+<a href="artist-detail.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="artist-form.html" title="Add / Edit Artist"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Add / Edit Artist</span>
+<a href="artist-form.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="albums.html" title="Album Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Album Management</span>
+<a href="albums.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="tracks.html" title="Track Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Track Management</span>
+<a href="tracks.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="playlists.html" title="Playlist Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Playlist Management</span>
+<a href="playlists.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="genres.html" title="Genre Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Genre Management</span>
+<a href="genres.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="seo.html" title="SEO Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">SEO Management</span>
+<a href="seo.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+<div>
+<div class="thumb"><iframe src="users.html" title="Users Management"></iframe></div>
+<div class="mt-3 flex items-center justify-between w-[280px]">
+<span class="text-[12px] font-bold">Users Management</span>
+<a href="users.html" class="text-[10px] font-bold text-primary">Open ↗</a>
+</div>
+</div>
+
+</div>
+</main>
+
+<footer class="max-w-6xl mx-auto px-6 pb-16 border-t border-outline-variant/30 pt-8">
+<p class="text-[11px] text-secondary">Static mockups, self-contained (Tailwind Play CDN). Every screen is fully linked — open <a href="dashboard.html" class="text-primary font-semibold">Dashboard</a> and click through the sidebar like the real app. The "browser window" chrome is presentation-only and drops away below 900px, leaving the real responsive layout.</p>
+</footer>
+
+</body>
+</html>

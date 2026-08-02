@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Rassik Native | Jai Shri Krishna — Mood</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="shared/tailwind-config.js"></script>
+<script src="shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="shared/base.css"/>
+</head>
+<body class="bg-[#05100e]">
+<div class="device-frame">
+<div class="device-notch"></div>
+<div class="device-screen font-sans text-ink-text">
+
+<header class="h-16 glass-dark border-b border-teal-glow/10 flex items-center justify-between px-4 z-50">
+<a href="home.html" class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<div class="flex items-center gap-1">
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+<button class="w-9 h-9 rounded-full flex items-center justify-center active:bg-ink-raised transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</header>
+
+<main class="pt-16 pb-16 no-scrollbar">
+
+<!-- Mood hero — carries the mood's own color, not chrome teal -->
+<div class="relative h-56 overflow-hidden bg-[#00875f]">
+<img src="https://picsum.photos/seed/krishnamix/700/500" class="w-full h-full object-cover opacity-40 mix-blend-overlay"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#00875f]/40 to-ink"></div>
+<div class="absolute inset-x-0 bottom-0 px-4 pb-5">
+<p class="text-[10px] font-bold text-white/80 uppercase tracking-widest mb-1">Devotional &middot; Mood Mix</p>
+<h1 class="text-3xl font-extrabold tracking-tight text-white">Jai Shri Krishna</h1>
+</div>
+</div>
+
+<div class="px-4 pt-5">
+<p class="text-[12.5px] text-mist leading-relaxed mb-5">Flutes, temple bells and evening aartis — a gentle devotional mix for quiet mornings and end-of-day reflection.</p>
+
+<div class="flex gap-6 mb-6">
+<div class="flex flex-col"><span class="text-lg font-bold font-mono text-teal-glow">42</span><span class="text-[10px] text-mist">Tracks</span></div>
+<div class="flex flex-col border-l border-teal-glow/10 pl-6"><span class="text-lg font-bold font-mono text-teal-glow">2.1M</span><span class="text-[10px] text-mist">Plays</span></div>
+</div>
+
+<div class="flex items-center gap-3 mb-9">
+<a href="now-playing.html" class="flex-1 h-12 bg-teal-glow text-ink rounded-full font-bold text-sm flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-glow-teal">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1">play_arrow</span> Play
+</a>
+<button class="w-12 h-12 border border-teal-glow/20 bg-ink-raised rounded-full flex items-center justify-center active:scale-[0.98] transition-transform shrink-0">
+<span class="material-symbols-outlined text-[20px] text-teal-glow">shuffle</span>
+</button>
+</div>
+
+<!-- Playlists in this mood -->
+<section class="mb-9">
+<h2 class="text-[15px] font-bold text-ink-text/90 mb-3.5">Playlists in This Mood</h2>
+<div class="flex gap-3 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-1">
+<div class="flex-none w-32 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/morningaarti/300/300" class="w-full h-full object-cover" alt="Morning Aarti"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Morning Aarti</h4>
+<p class="text-[10px] text-mist truncate font-mono">18 tracks</p>
+</div>
+<div class="flex-none w-32 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/eveningbhajans/300/300" class="w-full h-full object-cover" alt="Evening Bhajans"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Evening Bhajans</h4>
+<p class="text-[10px] text-mist truncate font-mono">24 tracks</p>
+</div>
+<div class="flex-none w-32 snap-start cursor-pointer">
+<div class="relative aspect-square mb-2 rounded-round-eight overflow-hidden ring-1 ring-teal-glow/10">
+<img src="https://picsum.photos/seed/fluteinstrumentals/300/300" class="w-full h-full object-cover" alt="Flute Instrumentals"/>
+</div>
+<h4 class="text-[12px] font-bold truncate">Flute Instrumentals</h4>
+<p class="text-[10px] text-mist truncate font-mono">15 tracks</p>
+</div>
+</div>
+</section>
+
+<!-- Top songs -->
+<section>
+<div class="flex justify-between items-center mb-3">
+<h2 class="text-[14px] font-bold">Top Songs</h2>
+<button class="text-[10px] font-bold text-mist uppercase tracking-wider">See All</button>
+</div>
+<div class="space-y-1">
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight bg-ink-raised/60 active:bg-ink-raised transition-colors">
+<span class="w-4 shrink-0"><span class="waveform inline-flex"><span class="played h-2"></span><span class="played h-3"></span><span class="played h-1.5"></span></span></span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/hareramhare/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Hare Ram Hare Krishna</h3><p class="text-[11px] text-mist truncate">Anup Jalota</p></div>
+<span class="text-[11px] font-mono text-mist">3:58</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-mist">2</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/govindabolo/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Govinda Bolo</h3><p class="text-[11px] text-mist truncate">Kailash Kher</p></div>
+<span class="text-[11px] font-mono text-mist">4:12</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-mist">3</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/radheradhe/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Radhe Radhe</h3><p class="text-[11px] text-mist truncate">Shreya Ghoshal</p></div>
+<span class="text-[11px] font-mono text-mist">5:03</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+<a href="now-playing.html" class="flex items-center gap-3 p-2 rounded-round-eight active:bg-ink-raised transition-colors">
+<span class="w-4 text-center text-[13px] font-mono text-mist">4</span>
+<div class="w-12 h-12 rounded-lg overflow-hidden shrink-0"><img src="https://picsum.photos/seed/venuvibrates/150/150" class="w-full h-full object-cover"/></div>
+<div class="flex-1 min-w-0"><h3 class="text-[13px] font-bold truncate">Venu Vibrates</h3><p class="text-[11px] text-mist truncate">Hariharan</p></div>
+<span class="text-[11px] font-mono text-mist">4:41</span>
+<span class="material-symbols-outlined text-mist-dim text-[18px]">more_vert</span>
+</a>
+</div>
+</section>
+</div>
+</main>
+
+</div>
+</div>
+</body>
+</html>

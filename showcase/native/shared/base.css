@@ -1,0 +1,131 @@
+/* Rassik Native — shared mockup chrome. Not app code: this file only
+   exists to present the screens as a believable phone mockup in a
+   desktop browser, and to degrade to a real full-screen layout when
+   opened on an actual phone. */
+
+/* Theme tokens. See design.md sections 3 and 7.
+   Values are the real production tokens from packages/ui/src/styles/globals.css
+   (same source admin-latest/web-latest transcribe) — dark block = real .dark
+   theme, light block = real :root theme. Only the alias names (ink, mist,
+   teal-glow, amber-glow, ...) are native-specific; the underlying colors are
+   identical to admin-latest/web-latest. */
+html {
+  --c-canvas: hsl(212 63% 11.6%);       /* = surface (dark) */
+  --c-surface: hsl(212 63% 8.0%);        /* = surface-container-lowest (dark) */
+  --c-surface-2: hsl(213 35% 18.0%);     /* = surface-container-high (dark) */
+  --c-text: hsl(220 100% 95.9%);         /* = on-surface (dark) */
+  --c-text-muted: hsl(226 19% 30.4%);    /* = secondary (dark) */
+  --c-text-faint: hsl(243 7% 49.2%);     /* = outline (dark) */
+  --c-accent: hsl(239 100% 87.6%);       /* = primary (dark, periwinkle) */
+  --c-accent-bright: hsl(242 100% 93.9%);/* = primary-container (dark) */
+  --c-amber: hsl(36 100% 65.1%);         /* = warning (dark) */
+  --c-glass: rgba(19, 43, 38, 0.72);
+  --c-glass-strong: rgba(12, 25, 23, 0.82);
+}
+html[data-theme="light"] {
+  --c-canvas: hsl(231 100% 98.6%);       /* = surface (light) */
+  --c-surface: hsl(0 0% 100%);           /* = surface-container-lowest (light) */
+  --c-surface-2: hsl(218 100% 93.1%);    /* = surface-container-high (light) */
+  --c-text: hsl(212 63% 11.6%);          /* = on-surface (light) */
+  --c-text-muted: hsl(224 15% 39.6%);    /* = secondary (light) */
+  --c-text-faint: hsl(243 7% 49.2%);     /* = outline (light) */
+  --c-accent: hsl(239 62% 55.3%);        /* = primary (light, indigo) */
+  --c-accent-bright: hsl(239 81% 65.5%); /* = primary-container (light) */
+  --c-amber: hsl(32 98% 47.0%);          /* = warning (light) */
+  --c-glass: rgba(255, 255, 255, 0.72);
+  --c-glass-strong: rgba(255, 255, 255, 0.85);
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #05100e;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ---- Device frame (desktop preview only) ----
+   The bezel/notch are presentational mockup chrome (a physical phone
+   case), not app UI — they stay black in both themes, same as a real
+   phone's bezel doesn't repaint when you flip system appearance. */
+.device-frame {
+  width: 393px;
+  height: 852px;
+  margin: 48px auto;
+  padding: 14px;
+  background: #000;
+  border-radius: 56px;
+  position: relative;
+  box-shadow:
+    0 40px 80px -20px rgba(0, 0, 0, 0.6),
+    0 0 0 2px rgba(255, 255, 255, 0.06) inset;
+}
+.device-notch {
+  position: absolute;
+  top: 14px; left: 50%;
+  transform: translateX(-50%);
+  width: 120px; height: 30px;
+  background: #000;
+  border-radius: 0 0 18px 18px;
+  z-index: 60;
+}
+.device-screen {
+  width: 100%; height: 100%;
+  border-radius: 42px;
+  overflow: hidden;
+  position: relative;
+  background: var(--c-canvas);
+}
+.device-screen > header { position: absolute; top: 0; left: 0; right: 0; }
+.device-screen > nav.tab-bar { position: absolute; bottom: 0; left: 0; right: 0; }
+.device-screen > main { position: absolute; inset: 0; overflow-y: auto; }
+
+@media (max-width: 640px) {
+  .device-frame { all: unset; display: block; width: 100vw; height: 100dvh; }
+  .device-notch { display: none; }
+  .device-screen { width: 100%; height: 100%; border-radius: 0; }
+}
+
+/* ---- Glass surfaces (native "texture" — never fully opaque) ---- */
+.glass-dark {
+  background: var(--c-glass);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+}
+.glass-darker {
+  background: var(--c-glass-strong);
+  backdrop-filter: blur(28px) saturate(140%);
+  -webkit-backdrop-filter: blur(28px) saturate(140%);
+}
+
+/* ---- Vinyl record signature ----
+   Deliberately theme-invariant: this represents a physical black vinyl
+   disc, which doesn't change color when you switch your phone's
+   appearance. Only the app chrome around it re-themes. */
+.vinyl {
+  border-radius: 9999px;
+  background:
+    radial-gradient(circle at center, #ff9568 0 6%, #1b1b1b 6.5% 8%, transparent 8.5%),
+    repeating-radial-gradient(circle at center, #16302b 0 2px, #0e211d 2px 4px);
+  box-shadow:
+    0 0 0 1px rgba(192, 193, 255, 0.25),
+    0 20px 60px -10px rgba(0, 0, 0, 0.6);
+}
+.vinyl img {
+  border-radius: 9999px;
+  /* transparent hole at the spindle so the amber label shows through,
+     opaque ring for the art, transparent past the groove edge */
+  -webkit-mask-image: radial-gradient(circle at center, transparent 0 7%, black 7.5% 34%, transparent 34.5%);
+          mask-image: radial-gradient(circle at center, transparent 0 7%, black 7.5% 34%, transparent 34.5%);
+}
+
+/* ---- Skeleton shimmer (loading-state reference) ---- */
+.skeleton {
+  background: linear-gradient(90deg, var(--c-surface) 0%, var(--c-surface-2) 50%, var(--c-surface) 100%);
+  background-size: 800px 100%;
+}
+
+/* ---- Waveform scrubber ---- */
+.waveform { display: flex; align-items: center; gap: 2px; height: 28px; }
+.waveform span { width: 2.5px; border-radius: 2px; background: var(--c-surface-2); display: block; }
+.waveform span.played { background: var(--c-accent); }
